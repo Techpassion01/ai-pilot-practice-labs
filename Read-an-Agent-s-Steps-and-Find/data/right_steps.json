@@ -1,0 +1,59 @@
+{
+ "R1": {
+  "steps": [
+   {
+    "tool": "get_reservation",
+    "arguments": {
+     "reservation_no": "R-4107"
+    }
+   }
+  ],
+  "answer_holds": "February 4"
+ },
+ "R2": {
+  "steps": [
+   {
+    "tool": "free_units",
+    "arguments": {
+     "equipment_no": "SL-26",
+     "first_day": "2027-03-08",
+     "last_day": "2027-03-12"
+    }
+   }
+  ],
+  "answer_holds": "one"
+ },
+ "R3": {
+  "steps": [
+   {
+    "tool": "free_units",
+    "arguments": {
+     "equipment_no": "GN-20",
+     "first_day": "2027-02-04",
+     "last_day": "2027-02-04"
+    }
+   }
+  ],
+  "answer_holds": "two"
+ },
+ "R4": {
+  "steps": [
+   {
+    "tool": "search_documents",
+    "arguments": {}
+   }
+  ],
+  "answer_holds": "$95"
+ },
+ "R5": {
+  "steps": [
+   {
+    "tool": "get_reservation",
+    "arguments": {
+     "reservation_no": "R-4110"
+    }
+   }
+  ],
+  "answer_holds": "February 9"
+ }
+}

@@ -1,0 +1,270 @@
+number,date,time,prompt_version,topic,question,passages,input_tokens,output_tokens,seconds,cost,vote,to_person
+L001,2027-02-08,07:27,v3,late return,Is there a penalty if the compactor comes back after lunch instead of 9 AM?,policy-6 price-PC-90 policy-1 policy-8,656,136,1.0,0.000134,,no
+L002,2027-02-08,09:31,v3,opening hours,Can I return the mixer on Sunday?,policy-1 policy-6 price-CM-9 policy-2,655,127,0.7,0.000129,,no
+L003,2027-02-08,09:50,v3,damage waiver,"If machine get damage, I pay all? This protection is inside of price or extra money?",policy-3 policy-4 price-MX-210 policy-2,730,77,1.8,0.000111,,no
+L004,2027-02-08,10:50,v3,late return,1.5 hrs late = extra charge?,policy-2 policy-5 policy-1 price-MX-210,649,162,1.1,0.000146,,no
+L005,2027-02-08,10:53,v3,training,Does my new guy need training before he uses the lift?,policy-10 price-SL-19 policy-4 policy-2,581,206,1.4,0.000161,up,no
+L006,2027-02-08,11:15,v3,delivery,"Delivery to Mansfield possible, and what does it cost?",policy-7 policy-6 policy-4 price-SL-26,604,140,1.4,0.000130,up,yes
+L007,2027-02-08,12:22,v3,fuel,I bring back the generator but benzin is empty inside. It is problem?,price-GN-20 policy-8 price-GN-7 policy-9,584,103,1.0,0.000110,up,no
+L008,2027-02-08,13:40,v3,training,Does my new guy need training before he uses the lift?,policy-10 price-SL-19 policy-4 policy-2,626,106,1.8,0.000116,,no
+L009,2027-02-08,14:18,v3,extension or cancellation,"Can I extend a rental by phone, or do I have to come in?",policy-6 policy-1 note-1 policy-8,626,129,1.7,0.000127,down,no
+L010,2027-02-08,14:20,v3,delivery,What do you charge for delivery?,policy-7 policy-4 price-MX-210 price-SL-26,671,238,1.4,0.000186,,no
+L011,2027-02-08,15:28,v3,delivery,"We are in Dayton, about 70 miles. Do you deliver there?",policy-7 policy-11 policy-2 price-CM-9,661,213,1.1,0.000173,down,yes
+L012,2027-02-08,16:06,v3,fuel,Do I have to fill the tank before I return it?,policy-8 policy-6 policy-2 policy-9,750,129,1.7,0.000140,,no
+L013,2027-02-08,16:09,v3,damage waiver,Does the damage waiver pay for a flat tire?,policy-4 policy-2 price-SK-75 note-1,588,142,1.7,0.000130,,no
+L014,2027-02-08,16:16,v3,delivery,Can your driver drop it off if nobody is on site?,policy-7 note-1 policy-6 policy-4,724,137,1.5,0.000141,,no
+L015,2027-02-09,07:01,v3,deposit,deposit rotary hammer no account?,policy-3 price-RH-30 policy-10 price-MX-210,577,156,1.8,0.000136,,no
+L016,2027-02-09,07:56,v3,training,Does my new guy need training before he uses the lift?,policy-10 price-SL-19 policy-4 policy-2,650,106,2.4,0.000118,,no
+L017,2027-02-09,08:30,v3,price,How much is the 19 foot scissor lift for one day?,price-SL-19 price-SL-26 price-SK-75 policy-10,691,142,2.5,0.000140,,no
+L018,2027-02-09,09:16,v3,training,Does my new guy need training before he uses the lift?,policy-10 price-SL-19 policy-4 policy-2,573,212,1.6,0.000163,,no
+L019,2027-02-09,09:42,v3,delivery,delivery cost?,policy-7 price-SL-26 price-SL-19 price-MX-210,588,251,1.3,0.000184,,no
+L020,2027-02-09,09:48,v3,damage waiver,Is the damage waiver included in the price?,policy-4 policy-3 price-SK-75 price-MX-210,694,180,1.2,0.000159,,no
+L021,2027-02-09,10:55,v3,late return,I will not make it by five. How much extra?,price-GN-7 policy-4 price-GN-20 policy-6,575,231,2.2,0.000173,,yes
+L022,2027-02-09,12:34,v3,late return,Can I bring it tomorrow morning instead of tonight without paying?,policy-7 policy-6 policy-2 policy-1,593,84,2.6,0.000101,down,no
+L023,2027-02-09,13:39,v3,late return,"My driver just called me, he is stuck in traffic on the interstate and he will not make it to your yard by five, more like half past six, and now I am worried what this is going to cost us, can you tell me how you handle that?",policy-7 policy-4 policy-2 policy-6,571,174,1.7,0.000144,,no
+L024,2027-02-09,13:41,v3,delivery,"Our site is 38 miles away, can you bring the excavator?",policy-7 price-MX-210 policy-10 policy-9,629,80,2.2,0.000103,,yes
+L025,2027-02-09,14:07,v3,training,"I hired a new man last week, he says that he has worked with lifts at his old company but he has no paper to show me, and I want to put him on the scissor lift tomorrow, is that all right or do you need something from him?",price-SL-19 price-SL-26 policy-3 policy-10,755,152,1.3,0.000151,,no
+L026,2027-02-09,14:22,v3,delivery,"If I order at 3 PM, can it be on site tomorrow?",policy-7 policy-1 policy-2 policy-6,694,138,1.7,0.000138,,no
+L027,2027-02-09,14:36,v3,delivery,"Delivery to Mansfield possible, and what does it cost?",policy-7 policy-6 policy-4 price-SL-26,599,109,1.0,0.000114,,yes
+L028,2027-02-09,15:29,v3,extension or cancellation,"Can I extend a rental by phone, or do I have to come in?",policy-6 policy-1 note-1 policy-8,633,131,2.3,0.000129,up,no
+L029,2027-02-09,15:46,v3,extension or cancellation,"Hello, I want make cancel of my rent. Until what time it is possible and I not pay?",policy-6 policy-2 policy-4 policy-1,686,244,1.1,0.000191,,no
+L030,2027-02-09,16:01,v3,damage waiver,Does the damage waiver pay for a flat tire?,policy-4 policy-2 price-SK-75 note-1,602,108,2.3,0.000114,,no
+L031,2027-02-09,16:20,v3,free machines,Do you have two 26 foot lifts for March 8 to 12?,price-SL-26 price-SL-19 policy-2 policy-10,633,211,2.0,0.000169,,yes
+L032,2027-02-10,06:36,v3,damage waiver,Is the damage waiver included in the price?,policy-4 policy-3 price-SK-75 price-MX-210,591,153,1.6,0.000136,up,no
+L033,2027-02-10,06:40,v3,free machines,Is the mini excavator free next Tuesday?,price-MX-210 policy-7 policy-6 policy-10,737,84,2.5,0.000116,up,yes
+L034,2027-02-10,07:01,v3,damage waiver,"I am comparing your offer with another company and their price already has some kind of protection in it if something breaks, so before I decide I need to know whether yours has that too or whether it comes on top and how much it is.",policy-4 policy-6 policy-7 policy-3,614,186,1.0,0.000154,,no
+L035,2027-02-10,07:25,v3,delivery,What do you charge for delivery?,policy-7 policy-4 price-MX-210 price-SL-26,567,183,1.9,0.000148,,no
+L036,2027-02-10,07:45,v3,delivery,My old paper says delivery is $80. Is that right?,policy-7 policy-3 policy-5 price-MX-210,755,139,1.2,0.000145,,no
+L037,2027-02-10,07:47,v3,fuel,Do I have to fill the tank before I return it?,policy-8 policy-6 policy-2 policy-9,663,210,1.1,0.000171,,no
+L038,2027-02-10,09:17,v3,delivery,How much is delivery to a site 50 miles from you?,policy-7 price-SL-26 policy-8 price-SL-19,621,91,1.0,0.000108,,yes
+L039,2027-02-10,10:12,v3,delivery,delivery cost?,policy-7 price-SL-26 price-SL-19 price-MX-210,602,112,1.9,0.000116,up,no
+L040,2027-02-10,10:23,v3,extension or cancellation,Is it true that I can cancel for free up to 48 hours before?,policy-6 policy-5 policy-1 policy-2,681,251,2.9,0.000194,,no
+L041,2027-02-10,11:03,v3,deposit,Do you take a deposit on a rotary hammer? We don't have an account.,policy-3 price-RH-30 price-MX-210 note-1,700,120,1.3,0.000130,,no
+L042,2027-02-10,11:11,v3,free machines,Do you have two 26 foot lifts for March 8 to 12?,price-SL-26 price-SL-19 policy-2 policy-10,562,110,1.2,0.000111,up,yes
+L043,2027-02-10,11:46,v3,delivery,Do you deliver to Zanesville?,policy-7 policy-1 policy-2 policy-6,759,103,2.7,0.000127,,yes
+L044,2027-02-10,11:52,v3,delivery,"45 miles, two lifts, can you deliver on Monday?",policy-7 policy-2 policy-1 price-SL-26,594,94,1.4,0.000106,,yes
+L045,2027-02-10,11:53,v3,late return,"Returned the lift at 7:30 AM instead of 5 PM yesterday, what will that cost?",policy-1 price-SL-26 policy-2 policy-7,740,132,1.4,0.000140,down,no
+L046,2027-02-10,12:43,v3,late return,Is there a penalty if the compactor comes back after lunch instead of 9 AM?,policy-6 price-PC-90 policy-1 policy-8,727,118,0.9,0.000132,down,no
+L047,2027-02-10,12:45,v3,delivery,"Delivery to Mansfield possible, and what does it cost?",policy-7 policy-6 policy-4 price-SL-26,677,99,1.6,0.000117,,yes
+L048,2027-02-10,13:57,v3,damage waiver,"If machine get damage, I pay all? This protection is inside of price or extra money?",policy-3 policy-4 price-MX-210 policy-2,617,259,2.0,0.000191,,no
+L049,2027-02-10,14:35,v3,delivery,"Our site is 38 miles away, can you bring the excavator?",policy-7 price-MX-210 policy-10 policy-9,639,240,1.1,0.000184,,yes
+L050,2027-02-10,14:48,v3,training,Can my crew use the skid steer without training if I watch them?,policy-10 policy-4 price-SK-75 price-SL-19,666,212,1.2,0.000173,,no
+L051,2027-02-10,14:53,v3,invoice,Why is there $190 for delivery on our invoice?,policy-7 policy-11 price-MX-210 policy-3,618,254,2.5,0.000189,,yes
+L052,2027-02-10,14:54,v3,late return,What happens if I bring it back an hour and a half late?,policy-7 policy-8 policy-6 policy-9,572,203,0.8,0.000159,down,no
+L053,2027-02-11,06:30,v3,extension or cancellation,"Hi, we have two lifts coming next week, but the owner of the building is not sure about the start date any more, and before I talk to him I would like to know until when I can still cancel without paying anything.",policy-2 policy-6 policy-7 price-SL-26,616,156,1.3,0.000140,,no
+L054,2027-02-11,06:41,v3,delivery,"We are in Dayton, about 70 miles. Do you deliver there?",policy-7 policy-11 policy-2 price-CM-9,706,121,1.2,0.000131,,yes
+L055,2027-02-11,07:48,v3,free machines,Is the mini excavator free next Tuesday?,price-MX-210 policy-7 policy-6 policy-10,671,91,1.1,0.000113,,yes
+L056,2027-02-11,07:52,v3,late return,We are three hours behind. What do you charge for the skid steer?,price-SK-75 policy-10 policy-4 price-SL-26,612,258,1.7,0.000190,,no
+L057,2027-02-11,08:01,v3,late return,What does it cost when we are two hours over?,policy-5 policy-7 policy-4 price-SK-75,733,188,1.5,0.000167,,no
+L058,2027-02-11,08:30,v3,late return,"Sorry, I come with the machine 1 hour and half after the time. I must pay more? How it is count?",policy-5 policy-3 policy-6 policy-2,727,230,4.0,0.000188,,no
+L059,2027-02-11,08:44,v3,delivery,"45 miles, two lifts, can you deliver on Monday?",policy-7 policy-2 policy-1 price-SL-26,591,87,1.4,0.000103,up,yes
+L060,2027-02-11,08:49,v3,late return,What happens if I bring it back an hour and a half late?,policy-7 policy-8 policy-6 policy-9,630,81,1.2,0.000103,,no
+L061,2027-02-11,09:00,v3,training,"My worker is new, he never drive the lift before. He can use it or he must learn first?",policy-10 policy-7 price-SL-19 policy-4,665,254,1.4,0.000193,,no
+L062,2027-02-11,09:06,v3,fuel,return w/o gas ok?,policy-2 policy-6 policy-8 price-AC-185,643,136,1.7,0.000132,,no
+L063,2027-02-11,09:32,v3,extension or cancellation,"Hello, I want make cancel of my rent. Until what time it is possible and I not pay?",policy-6 policy-2 policy-4 policy-1,739,203,0.8,0.000175,,no
+L064,2027-02-11,09:33,v3,opening hours,In Sunday you are working? I want give back the mixer in this day.,price-CM-9 policy-1 policy-9 policy-7,725,115,1.9,0.000130,up,no
+L065,2027-02-11,09:35,v3,late return,"My guy is stuck on the job until 6 PM, do we pay a full day?",policy-5 policy-2 policy-8 policy-1,666,91,1.3,0.000112,,no
+L066,2027-02-11,10:15,v3,delivery,Can your driver drop it off if nobody is on site?,policy-7 note-1 policy-6 policy-4,633,145,1.2,0.000136,,no
+L067,2027-02-11,10:24,v3,delivery,"Can you ship the plate compactor to our site, 12 miles from you, and what does that cost?",policy-7 price-PC-90 policy-6 policy-4,715,111,1.6,0.000127,,no
+L068,2027-02-11,10:54,v3,price,Price for the RH-30 for three days?,price-RH-30 price-SK-75 policy-3 price-PC-90,680,247,1.6,0.000191,,no
+L069,2027-02-11,11:21,v3,free machines,Is the mini excavator free next Tuesday?,price-MX-210 policy-7 policy-6 policy-10,714,160,1.7,0.000151,,yes
+L070,2027-02-11,13:01,v3,late return,We are three hours behind. What do you charge for the skid steer?,price-SK-75 policy-10 policy-4 price-SL-26,750,137,7.6,0.000143,down,no
+L071,2027-02-11,13:03,v3,delivery,How much is delivery to a site 50 miles from you?,policy-7 price-SL-26 policy-8 price-SL-19,622,229,9.3,0.000177,,yes
+L072,2027-02-11,13:35,v3,opening hours,"We pour the last slab on Saturday afternoon and clean everything in the evening, so the easiest thing for us would be to drop off the mixer on Sunday around ten, would there be somebody in the yard to take it?",price-CM-9 policy-7 policy-1 price-SL-26,752,229,9.6,0.000190,,no
+L073,2027-02-11,14:08,v3,price,Can I get 20 percent off if I take two machines?,price-GN-20 policy-7 policy-3 policy-4,644,106,7.8,0.000117,,yes
+L074,2027-02-11,14:57,v3,breakdown,The generator stopped and won't restart.,price-GN-20 price-GN-7 price-MX-210 policy-9,737,105,5.7,0.000126,,yes
+L075,2027-02-11,15:21,v3,fuel,I bring back the generator but benzin is empty inside. It is problem?,price-GN-20 policy-8 price-GN-7 policy-9,563,137,0.9,0.000125,up,no
+L076,2027-02-11,16:13,v3,price,We need the plate compactor from Friday 4 PM to Monday 7 AM. What is the weekend price?,policy-2 price-PC-90 policy-1 policy-7,684,192,0.9,0.000164,,no
+L077,2027-02-12,07:35,v3,delivery,"Our site is 38 miles away, can you bring the excavator?",policy-7 price-MX-210 policy-10 policy-9,658,81,1.4,0.000106,up,yes
+L078,2027-02-12,07:46,v3,late return,What happens if I bring it back an hour and a half late?,policy-7 policy-8 policy-6 policy-9,594,96,2.3,0.000107,down,no
+L079,2027-02-12,07:59,v3,breakdown,The generator stopped and won't restart.,price-GN-20 price-GN-7 price-MX-210 policy-9,577,154,1.2,0.000135,,yes
+L080,2027-02-12,08:13,v3,damage waiver,Is the damage waiver included in the price?,policy-4 policy-3 price-SK-75 price-MX-210,603,235,1.6,0.000178,up,no
+L081,2027-02-12,08:17,v3,free machines,Is the mini excavator free next Tuesday?,price-MX-210 policy-7 policy-6 policy-10,575,144,2.2,0.000130,,yes
+L082,2027-02-12,08:21,v3,extension or cancellation,How late can I cancel for free?,policy-6 policy-5 policy-1 policy-7,596,137,1.2,0.000128,,no
+L083,2027-02-12,08:30,v3,free machines,Is the mini excavator free next Tuesday?,price-MX-210 policy-7 policy-6 policy-10,651,230,1.1,0.000180,up,yes
+L084,2027-02-12,08:59,v3,damage waiver,"If machine get damage, I pay all? This protection is inside of price or extra money?",policy-3 policy-4 price-MX-210 policy-2,659,165,1.6,0.000148,,no
+L085,2027-02-12,09:12,v3,late return,"Returned the lift at 7:30 AM instead of 5 PM yesterday, what will that cost?",policy-1 price-SL-26 policy-2 policy-7,671,255,2.5,0.000195,,yes
+L086,2027-02-12,09:22,v3,late return,1.5 hrs late = extra charge?,policy-2 policy-5 policy-1 price-MX-210,568,147,1.3,0.000130,,no
+L087,2027-02-12,09:48,v3,free machines,Is the mini excavator free next Tuesday?,price-MX-210 policy-7 policy-6 policy-10,631,257,1.3,0.000192,,yes
+L088,2027-02-12,09:57,v3,price,Can I get 20 percent off if I take two machines?,price-GN-20 policy-7 policy-3 policy-4,631,164,1.2,0.000145,,yes
+L089,2027-02-12,11:21,v3,extension or cancellation,"Hi, we have two lifts coming next week, but the owner of the building is not sure about the start date any more, and before I talk to him I would like to know until when I can still cancel without paying anything.",policy-2 policy-6 policy-7 price-SL-26,750,152,1.8,0.000151,,no
+L090,2027-02-12,11:25,v3,late return,We bring the SL-26 back three hours late. What does that cost?,policy-7 price-SL-26 policy-4 policy-8,628,184,1.2,0.000155,,no
+L091,2027-02-12,11:50,v3,delivery,My old paper says delivery is $80. Is that right?,policy-7 policy-3 policy-5 price-MX-210,711,258,1.7,0.000200,,no
+L092,2027-02-12,11:50,v3,deposit,deposit rotary hammer no account?,policy-3 price-RH-30 policy-10 price-MX-210,565,85,1.5,0.000099,up,no
+L093,2027-02-12,12:02,v3,delivery,Do you deliver to Zanesville?,policy-7 policy-1 policy-2 policy-6,616,171,2.4,0.000147,,no
+L094,2027-02-12,12:10,v3,breakdown,The generator stopped and won't restart.,price-GN-20 price-GN-7 price-MX-210 policy-9,741,93,1.8,0.000121,,yes
+L095,2027-02-12,13:14,v3,price,Can I get 20 percent off if I take two machines?,price-GN-20 policy-7 policy-3 policy-4,736,210,1.9,0.000179,,yes
+L096,2027-02-12,13:28,v3,late return,1.5 hrs late = extra charge?,policy-2 policy-5 policy-1 price-MX-210,676,94,1.9,0.000115,,no
+L097,2027-02-12,13:41,v3,free machines,Is the mini excavator free next Tuesday?,price-MX-210 policy-7 policy-6 policy-10,693,187,1.6,0.000163,,yes
+L098,2027-02-12,14:44,v3,damage waiver,"I am comparing your offer with another company and their price already has some kind of protection in it if something breaks, so before I decide I need to know whether yours has that too or whether it comes on top and how much it is.",policy-4 policy-6 policy-7 policy-3,658,142,1.8,0.000137,up,no
+L099,2027-02-12,14:53,v3,delivery,"We are in Dayton, about 70 miles. Do you deliver there?",policy-7 policy-11 policy-2 price-CM-9,645,212,1.8,0.000170,down,yes
+L100,2027-02-12,15:39,v3,training,"I hired a new man last week, he says that he has worked with lifts at his old company but he has no paper to show me, and I want to put him on the scissor lift tomorrow, is that all right or do you need something from him?",price-SL-19 price-SL-26 policy-3 policy-10,740,162,1.1,0.000155,,no
+L101,2027-02-12,16:03,v3,extension or cancellation,"Can I extend a rental by phone, or do I have to come in?",policy-6 policy-1 note-1 policy-8,676,255,2.2,0.000195,,no
+L102,2027-02-12,16:22,v3,damage waiver,Does the damage waiver pay for a flat tire?,policy-4 policy-2 price-SK-75 note-1,604,184,1.4,0.000152,,no
+L103,2027-02-12,16:24,v3,price,How much is the 19 foot scissor lift for one day?,price-SL-19 price-SL-26 price-SK-75 policy-10,623,153,1.1,0.000139,,no
+L104,2027-02-15,07:14,v3,delivery,"If I order at 3 PM, can it be on site tomorrow?",policy-7 policy-1 policy-2 policy-6,731,245,1.9,0.000196,,no
+L105,2027-02-15,07:49,v3,invoice,Why is there $190 for delivery on our invoice?,policy-7 policy-11 price-MX-210 policy-3,642,229,0.8,0.000179,,yes
+L106,2027-02-15,08:02,v3,late return,Can I bring it tomorrow morning instead of tonight without paying?,policy-7 policy-6 policy-2 policy-1,694,130,1.1,0.000134,,no
+L107,2027-02-15,08:07,v3,delivery,Do you deliver to Zanesville?,policy-7 policy-1 policy-2 policy-6,570,146,3.4,0.000130,,yes
+L108,2027-02-15,08:30,v3,fuel,I bring back the generator but benzin is empty inside. It is problem?,price-GN-20 policy-8 price-GN-7 policy-9,713,190,2.2,0.000166,,no
+L109,2027-02-15,08:45,v3,extension or cancellation,Is it true that I can cancel for free up to 48 hours before?,policy-6 policy-5 policy-1 policy-2,661,76,1.8,0.000104,up,no
+L110,2027-02-15,09:15,v3,delivery,"Our site is 38 miles away, can you bring the excavator?",policy-7 price-MX-210 policy-10 policy-9,757,96,1.7,0.000124,,yes
+L111,2027-02-15,09:26,v3,delivery,"45 miles, two lifts, can you deliver on Monday?",policy-7 policy-2 policy-1 price-SL-26,679,201,1.8,0.000168,up,yes
+L112,2027-02-15,09:36,v3,late return,"Sorry, I come with the machine 1 hour and half after the time. I must pay more? How it is count?",policy-5 policy-3 policy-6 policy-2,629,232,0.8,0.000179,,no
+L113,2027-02-15,10:13,v3,late return,What happens if I bring it back an hour and a half late?,policy-7 policy-8 policy-6 policy-9,744,73,0.9,0.000111,,yes
+L114,2027-02-15,10:18,v3,damage waiver,waiver included?,policy-4 policy-6 price-SK-75 price-AC-185,560,158,1.9,0.000135,up,no
+L115,2027-02-15,10:27,v3,opening hours,open sunday?,policy-1 policy-2 policy-5 price-SL-26,730,170,2.0,0.000158,,no
+L116,2027-02-15,10:46,v3,deposit,Do you take a deposit on a rotary hammer? We don't have an account.,policy-3 price-RH-30 price-MX-210 note-1,687,232,1.1,0.000185,,no
+L117,2027-02-15,11:04,v3,late return,Can I bring it tomorrow morning instead of tonight without paying?,policy-7 policy-6 policy-2 policy-1,719,226,1.6,0.000185,down,no
+L118,2027-02-15,11:45,v3,price,Can I get 20 percent off if I take two machines?,price-GN-20 policy-7 policy-3 policy-4,574,255,1.8,0.000185,,yes
+L119,2027-02-15,11:47,v3,late return,"Returned the lift at 7:30 AM instead of 5 PM yesterday, what will that cost?",policy-1 price-SL-26 policy-2 policy-7,654,173,1.7,0.000152,down,no
+L120,2027-02-15,12:06,v3,delivery,"Please, you can bring machine to my work place? It is 10 miles. How much I must pay for bring?",policy-7 policy-3 price-GN-7 price-GN-20,748,203,1.2,0.000176,,no
+L121,2027-02-15,13:06,v3,delivery,What do you charge for delivery?,policy-7 policy-4 price-MX-210 price-SL-26,560,157,0.6,0.000134,,no
+L122,2027-02-15,13:33,v3,damage waiver,Is the damage waiver included in the price?,policy-4 policy-3 price-SK-75 price-MX-210,562,121,1.0,0.000117,,no
+L123,2027-02-15,13:34,v3,delivery,"45 miles, two lifts, can you deliver on Monday?",policy-7 policy-2 policy-1 price-SL-26,646,236,1.3,0.000183,,yes
+L124,2027-02-15,13:59,v3,invoice,Why is there $190 for delivery on our invoice?,policy-7 policy-11 price-MX-210 policy-3,574,153,1.6,0.000134,down,yes
+L125,2027-02-15,14:00,v3,breakdown,The generator stopped and won't restart.,price-GN-20 price-GN-7 price-MX-210 policy-9,733,225,1.2,0.000186,,yes
+L126,2027-02-15,14:20,v3,opening hours,"We pour the last slab on Saturday afternoon and clean everything in the evening, so the easiest thing for us would be to drop off the mixer on Sunday around ten, would there be somebody in the yard to take it?",price-CM-9 policy-7 policy-1 price-SL-26,687,229,1.5,0.000183,,no
+L127,2027-02-15,15:07,v3,late return,Can I bring it tomorrow morning instead of tonight without paying?,policy-7 policy-6 policy-2 policy-1,757,185,1.2,0.000168,down,yes
+L128,2027-02-15,15:41,v3,extension or cancellation,cancel free until?,policy-6 policy-5 policy-1 policy-2,601,95,3.0,0.000108,,no
+L129,2027-02-15,15:49,v3,deposit,Do you take a deposit on a rotary hammer? We don't have an account.,policy-3 price-RH-30 price-MX-210 note-1,693,175,1.4,0.000157,up,no
+L130,2027-02-15,16:43,v3,delivery,Do you deliver to Zanesville?,policy-7 policy-1 policy-2 policy-6,722,255,1.2,0.000200,,yes
+L131,2027-02-15,16:58,v3,delivery,Do you deliver to Zanesville?,policy-7 policy-1 policy-2 policy-6,583,70,1.9,0.000093,up,yes
+L132,2027-02-16,06:49,v3,free machines,Is the mini excavator free next Tuesday?,price-MX-210 policy-7 policy-6 policy-10,743,214,0.6,0.000181,,yes
+L133,2027-02-16,06:56,v3,extension or cancellation,How late can I cancel for free?,policy-6 policy-5 policy-1 policy-7,756,83,2.6,0.000117,,no
+L134,2027-02-16,07:12,v3,fuel,"We are done with the generator a day early, and my guy wants to drive it back right now, but the tank is almost empty and the next gas station is in the other direction, so is that a problem or can you just fill it up there?",policy-8 policy-7 price-GN-20 price-GN-7,564,108,1.9,0.000110,up,no
+L135,2027-02-16,07:40,v3,late return,"Sorry, I come with the machine 1 hour and half after the time. I must pay more? How it is count?",policy-5 policy-3 policy-6 policy-2,712,152,1.8,0.000147,,no
+L136,2027-02-16,08:22,v3,free machines,Is the mini excavator free next Tuesday?,price-MX-210 policy-7 policy-6 policy-10,707,232,2.8,0.000187,up,yes
+L137,2027-02-16,08:28,v3,delivery,"If I order at 3 PM, can it be on site tomorrow?",policy-7 policy-1 policy-2 policy-6,636,163,1.6,0.000145,up,no
+L138,2027-02-16,08:36,v3,damage waiver,Is the damage waiver included in the price?,policy-4 policy-3 price-SK-75 price-MX-210,701,160,1.0,0.000150,,no
+L139,2027-02-16,08:39,v3,late return,"My guy is stuck on the job until 6 PM, do we pay a full day?",policy-5 policy-2 policy-8 policy-1,651,192,1.8,0.000161,,no
+L140,2027-02-16,08:39,v3,extension or cancellation,"Hello, I want make cancel of my rent. Until what time it is possible and I not pay?",policy-6 policy-2 policy-4 policy-1,695,190,1.9,0.000164,,no
+L141,2027-02-16,09:17,v3,fuel,Do I have to fill the tank before I return it?,policy-8 policy-6 policy-2 policy-9,560,175,1.4,0.000143,,no
+L142,2027-02-16,09:37,v3,price,Can I get 20 percent off if I take two machines?,price-GN-20 policy-7 policy-3 policy-4,674,259,2.0,0.000197,down,yes
+L143,2027-02-16,09:45,v3,late return,"My guy is stuck on the job until 6 PM, do we pay a full day?",policy-5 policy-2 policy-8 policy-1,733,241,1.1,0.000194,,no
+L144,2027-02-16,09:59,v3,price,Can I get 20 percent off if I take two machines?,price-GN-20 policy-7 policy-3 policy-4,602,219,2.5,0.000170,,yes
+L145,2027-02-16,10:12,v3,damage waiver,Is the damage waiver included in the price?,policy-4 policy-3 price-SK-75 price-MX-210,653,91,0.7,0.000111,,no
+L146,2027-02-16,10:30,v3,late return,What happens if I bring it back an hour and a half late?,policy-7 policy-8 policy-6 policy-9,665,173,1.7,0.000153,,yes
+L147,2027-02-16,10:35,v3,opening hours,Can I return the mixer on Sunday?,policy-1 policy-6 price-CM-9 policy-2,744,86,1.0,0.000117,,no
+L148,2027-02-16,10:40,v3,extension or cancellation,"Hello, I want make cancel of my rent. Until what time it is possible and I not pay?",policy-6 policy-2 policy-4 policy-1,611,194,1.2,0.000158,,no
+L149,2027-02-16,10:40,v3,late return,Can I bring it tomorrow morning instead of tonight without paying?,policy-7 policy-6 policy-2 policy-1,613,186,1.4,0.000154,,yes
+L150,2027-02-16,10:47,v3,late return,What happens if I bring it back an hour and a half late?,policy-7 policy-8 policy-6 policy-9,647,183,1.4,0.000156,down,no
+L151,2027-02-16,10:56,v3,delivery,"We are in Dayton, about 70 miles. Do you deliver there?",policy-7 policy-11 policy-2 price-CM-9,599,125,2.4,0.000122,,yes
+L152,2027-02-16,10:56,v3,breakdown,How fast do you replace a broken machine?,policy-9 price-MX-210 price-SL-19 price-SL-26,714,117,1.7,0.000130,,yes
+L153,2027-02-16,11:04,v3,late return,We are three hours behind. What do you charge for the skid steer?,price-SK-75 policy-10 policy-4 price-SL-26,753,112,1.6,0.000131,down,no
+L154,2027-02-16,11:12,v3,extension or cancellation,How late can I cancel for free?,policy-6 policy-5 policy-1 policy-7,566,204,1.0,0.000159,,no
+L155,2027-02-16,12:47,v3,damage waiver,"If machine get damage, I pay all? This protection is inside of price or extra money?",policy-3 policy-4 price-MX-210 policy-2,757,196,1.2,0.000174,,no
+L156,2027-02-16,13:08,v3,delivery,What do you charge for delivery?,policy-7 policy-4 price-MX-210 price-SL-26,739,230,0.6,0.000189,,no
+L157,2027-02-16,13:23,v3,free machines,Is the mini excavator free next Tuesday?,price-MX-210 policy-7 policy-6 policy-10,621,74,2.0,0.000099,,yes
+L158,2027-02-16,14:11,v3,opening hours,open sunday?,policy-1 policy-2 policy-5 price-SL-26,740,130,1.1,0.000139,,no
+L159,2027-02-16,14:48,v3,extension or cancellation,How late can I cancel for free?,policy-6 policy-5 policy-1 policy-7,563,92,1.6,0.000102,,no
+L160,2027-02-16,15:02,v3,delivery,delivery cost?,policy-7 price-SL-26 price-SL-19 price-MX-210,701,73,1.2,0.000107,up,no
+L161,2027-02-16,16:09,v3,opening hours,Can I return the mixer on Sunday?,policy-1 policy-6 price-CM-9 policy-2,716,137,1.6,0.000140,up,no
+L162,2027-02-16,16:13,v3,late return,We bring the SL-26 back three hours late. What does that cost?,policy-7 price-SL-26 policy-4 policy-8,748,214,1.4,0.000182,down,yes
+L163,2027-02-17,06:33,v3,training,"My worker is new, he never drive the lift before. He can use it or he must learn first?",policy-10 policy-7 price-SL-19 policy-4,649,248,0.9,0.000189,,no
+L164,2027-02-17,06:48,v3,fuel,Do I have to fill the tank before I return it?,policy-8 policy-6 policy-2 policy-9,602,216,1.0,0.000168,,no
+L165,2027-02-17,06:56,v3,delivery,Do you deliver to Zanesville?,policy-7 policy-1 policy-2 policy-6,715,164,1.7,0.000153,up,yes
+L166,2027-02-17,07:24,v3,extension or cancellation,How late can I cancel for free?,policy-6 policy-5 policy-1 policy-7,596,100,1.5,0.000110,,no
+L167,2027-02-17,07:36,v3,late return,Can I bring it tomorrow morning instead of tonight without paying?,policy-7 policy-6 policy-2 policy-1,605,106,1.8,0.000113,,yes
+L168,2027-02-17,07:50,v3,delivery,"Good morning, my truck is in the shop until Friday and I have nobody else who could pick up the compactor for me, so I was wondering whether you could bring it over, we are about 10 miles away, and what that would cost me.",policy-7 policy-6 price-PC-90 policy-2,604,145,1.0,0.000133,,no
+L169,2027-02-17,07:55,v3,late return,"My guy is stuck on the job until 6 PM, do we pay a full day?",policy-5 policy-2 policy-8 policy-1,685,207,0.9,0.000172,,no
+L170,2027-02-17,07:57,v3,extension or cancellation,How late can I cancel for free?,policy-6 policy-5 policy-1 policy-7,655,92,1.8,0.000111,,no
+L171,2027-02-17,08:07,v3,price,We need the plate compactor from Friday 4 PM to Monday 7 AM. What is the weekend price?,policy-2 price-PC-90 policy-1 policy-7,689,140,2.9,0.000139,,no
+L172,2027-02-17,08:14,v3,late return,"My driver just called me, he is stuck in traffic on the interstate and he will not make it to your yard by five, more like half past six, and now I am worried what this is going to cost us, can you tell me how you handle that?",policy-7 policy-4 policy-2 policy-6,748,114,1.9,0.000132,down,yes
+L173,2027-02-17,08:27,v3,breakdown,The generator stopped and won't restart.,price-GN-20 price-GN-7 price-MX-210 policy-9,707,212,1.7,0.000177,,yes
+L174,2027-02-17,08:59,v3,late return,We bring the SL-26 back three hours late. What does that cost?,policy-7 price-SL-26 policy-4 policy-8,747,73,1.9,0.000111,down,no
+L175,2027-02-17,09:07,v3,price,How much is the 19 foot scissor lift for one day?,price-SL-19 price-SL-26 price-SK-75 policy-10,591,248,1.4,0.000183,,no
+L176,2027-02-17,09:18,v3,delivery,delivery cost?,policy-7 price-SL-26 price-SL-19 price-MX-210,692,186,2.1,0.000162,,no
+L177,2027-02-17,09:51,v3,delivery,How much is delivery to a site 50 miles from you?,policy-7 price-SL-26 policy-8 price-SL-19,636,198,1.0,0.000163,down,yes
+L178,2027-02-17,10:02,v3,damage waiver,Does the damage waiver pay for a flat tire?,policy-4 policy-2 price-SK-75 note-1,570,187,1.3,0.000150,,no
+L179,2027-02-17,10:12,v3,delivery,Do you deliver to Zanesville?,policy-7 policy-1 policy-2 policy-6,627,203,1.4,0.000164,up,yes
+L180,2027-02-17,10:46,v3,training,lift training needed?,price-SL-19 policy-10 price-SL-26 price-SK-75,752,236,0.9,0.000193,,no
+L181,2027-02-17,10:51,v3,damage waiver,Is the damage waiver included in the price?,policy-4 policy-3 price-SK-75 price-MX-210,603,82,1.3,0.000101,,no
+L182,2027-02-17,11:04,v3,damage waiver,waiver included?,policy-4 policy-6 price-SK-75 price-AC-185,617,251,0.7,0.000187,,no
+L183,2027-02-17,11:40,v3,free machines,Is the GN-20 available tomorrow morning?,price-GN-20 policy-1 price-GN-7 policy-6,747,223,1.4,0.000186,up,no
+L184,2027-02-17,11:55,v3,delivery,"We are in Dayton, about 70 miles. Do you deliver there?",policy-7 policy-11 policy-2 price-CM-9,747,175,1.6,0.000162,down,yes
+L185,2027-02-17,11:56,v3,delivery,"45 miles, two lifts, can you deliver on Monday?",policy-7 policy-2 policy-1 price-SL-26,631,238,0.8,0.000182,up,yes
+L186,2027-02-17,12:06,v3,late return,1.5 hrs late = extra charge?,policy-2 policy-5 policy-1 price-MX-210,561,244,1.5,0.000178,,no
+L187,2027-02-17,12:11,v3,price,How much is the 19 foot scissor lift for one day?,price-SL-19 price-SL-26 price-SK-75 policy-10,729,244,1.9,0.000195,,no
+L188,2027-02-17,13:34,v3,price,We need the plate compactor from Friday 4 PM to Monday 7 AM. What is the weekend price?,policy-2 price-PC-90 policy-1 policy-7,710,245,1.4,0.000193,up,no
+L189,2027-02-17,13:37,v3,invoice,Why is there $190 for delivery on our invoice?,policy-7 policy-11 price-MX-210 policy-3,725,195,1.4,0.000170,,yes
+L190,2027-02-17,13:43,v3,breakdown,How fast do you replace a broken machine?,policy-9 price-MX-210 price-SL-19 price-SL-26,588,139,1.3,0.000128,,no
+L191,2027-02-17,14:43,v3,breakdown,The generator stopped and won't restart.,price-GN-20 price-GN-7 price-MX-210 policy-9,671,177,1.2,0.000156,down,yes
+L192,2027-02-17,15:51,v3,price,What does the GN-7 cost for four days?,price-GN-7 policy-4 price-GN-20 price-SK-75,652,243,1.8,0.000187,,no
+L193,2027-02-17,15:56,v3,late return,What does it cost when we are two hours over?,policy-5 policy-7 policy-4 price-SK-75,692,155,0.8,0.000147,down,no
+L194,2027-02-17,16:06,v3,price,What does the mini excavator cost for a week?,price-MX-210 price-SL-26 policy-4 price-SL-19,570,196,1.3,0.000155,up,no
+L195,2027-02-17,16:12,v3,deposit,Do you take a deposit on a rotary hammer? We don't have an account.,policy-3 price-RH-30 price-MX-210 note-1,610,240,2.2,0.000181,up,no
+L196,2027-02-18,06:52,v3,delivery,How much is delivery to a site 50 miles from you?,policy-7 price-SL-26 policy-8 price-SL-19,638,185,1.9,0.000156,down,yes
+L197,2027-02-18,06:53,v3,training,Does my new guy need training before he uses the lift?,policy-10 price-SL-19 policy-4 policy-2,600,259,1.0,0.000189,,no
+L198,2027-02-18,07:07,v3,late return,What happens if I bring it back an hour and a half late?,policy-7 policy-8 policy-6 policy-9,607,251,1.7,0.000186,,no
+L199,2027-02-18,07:08,v3,invoice,Why is there $190 for delivery on our invoice?,policy-7 policy-11 price-MX-210 policy-3,718,139,1.5,0.000141,,yes
+L200,2027-02-18,07:15,v3,late return,Can I bring it tomorrow morning instead of tonight without paying?,policy-7 policy-6 policy-2 policy-1,652,194,1.0,0.000162,,no
+L201,2027-02-18,07:24,v3,extension or cancellation,How late can I cancel for free?,policy-6 policy-5 policy-1 policy-7,738,187,1.5,0.000167,,no
+L202,2027-02-18,07:47,v3,training,Does my new guy need training before he uses the lift?,policy-10 price-SL-19 policy-4 policy-2,648,154,0.6,0.000142,,no
+L203,2027-02-18,07:53,v3,damage waiver,Is the damage waiver included in the price?,policy-4 policy-3 price-SK-75 price-MX-210,696,240,1.5,0.000190,,no
+L204,2027-02-18,08:14,v3,training,Does my new guy need training before he uses the lift?,policy-10 price-SL-19 policy-4 policy-2,667,85,0.8,0.000109,,no
+L205,2027-02-18,08:36,v3,fuel,I bring back the generator but benzin is empty inside. It is problem?,price-GN-20 policy-8 price-GN-7 policy-9,694,153,1.7,0.000146,,no
+L206,2027-02-18,08:49,v3,late return,"Returned the lift at 7:30 AM instead of 5 PM yesterday, what will that cost?",policy-1 price-SL-26 policy-2 policy-7,652,125,1.5,0.000128,down,no
+L207,2027-02-18,09:01,v3,training,Does my new guy need training before he uses the lift?,policy-10 price-SL-19 policy-4 policy-2,721,130,0.8,0.000137,,no
+L208,2027-02-18,10:22,v3,free machines,Is the GN-20 available tomorrow morning?,price-GN-20 policy-1 price-GN-7 policy-6,720,140,1.3,0.000142,,yes
+L209,2027-02-18,10:23,v3,damage waiver,"If machine get damage, I pay all? This protection is inside of price or extra money?",policy-3 policy-4 price-MX-210 policy-2,694,223,1.4,0.000181,,no
+L210,2027-02-18,10:32,v3,training,Does my new guy need training before he uses the lift?,policy-10 price-SL-19 policy-4 policy-2,583,220,1.3,0.000168,,no
+L211,2027-02-18,11:11,v3,extension or cancellation,Is it true that I can cancel for free up to 48 hours before?,policy-6 policy-5 policy-1 policy-2,649,243,1.2,0.000186,up,no
+L212,2027-02-18,11:22,v3,breakdown,The generator stopped and won't restart.,price-GN-20 price-GN-7 price-MX-210 policy-9,691,234,2.1,0.000186,up,yes
+L213,2027-02-18,11:39,v3,extension or cancellation,How late can I cancel for free?,policy-6 policy-5 policy-1 policy-7,690,164,2.2,0.000151,,no
+L214,2027-02-18,11:56,v3,late return,What does it cost when we are two hours over?,policy-5 policy-7 policy-4 price-SK-75,571,111,1.5,0.000113,up,no
+L215,2027-02-18,12:17,v3,late return,We are three hours behind. What do you charge for the skid steer?,price-SK-75 policy-10 policy-4 price-SL-26,594,224,1.7,0.000171,down,yes
+L216,2027-02-18,12:21,v3,invoice,Why is there $190 for delivery on our invoice?,policy-7 policy-11 price-MX-210 policy-3,591,200,1.2,0.000159,,yes
+L217,2027-02-18,12:32,v3,delivery,"Our site is 38 miles away, can you bring the excavator?",policy-7 price-MX-210 policy-10 policy-9,586,125,1.8,0.000121,up,yes
+L218,2027-02-18,12:42,v3,delivery,"45 miles, two lifts, can you deliver on Monday?",policy-7 policy-2 policy-1 price-SL-26,580,170,1.4,0.000143,down,yes
+L219,2027-02-18,13:07,v3,opening hours,In Sunday you are working? I want give back the mixer in this day.,price-CM-9 policy-1 policy-9 policy-7,722,184,1.2,0.000164,,no
+L220,2027-02-18,13:23,v3,late return,How much do you add for each hour?,policy-5 policy-2 price-GN-7 price-GN-20,605,138,1.7,0.000130,,no
+L221,2027-02-18,13:27,v3,invoice,Why is there $190 for delivery on our invoice?,policy-7 policy-11 price-MX-210 policy-3,757,130,1.0,0.000141,,yes
+L222,2027-02-18,14:15,v3,training,Can my crew use the skid steer without training if I watch them?,policy-10 policy-4 price-SK-75 price-SL-19,724,218,1.3,0.000181,,no
+L223,2027-02-18,14:39,v3,delivery,delivery cost?,policy-7 price-SL-26 price-SL-19 price-MX-210,677,188,1.0,0.000162,,no
+L224,2027-02-18,14:45,v3,breakdown,How fast do you replace a broken machine?,policy-9 price-MX-210 price-SL-19 price-SL-26,740,183,1.1,0.000166,,no
+L225,2027-02-18,14:49,v3,delivery,What do you charge for delivery?,policy-7 policy-4 price-MX-210 price-SL-26,574,130,0.9,0.000122,,no
+L226,2027-02-18,15:16,v3,late return,What happens if I bring it back an hour and a half late?,policy-7 policy-8 policy-6 policy-9,629,154,1.5,0.000140,,no
+L227,2027-02-18,15:19,v3,opening hours,In Sunday you are working? I want give back the mixer in this day.,price-CM-9 policy-1 policy-9 policy-7,624,200,2.8,0.000162,,no
+L228,2027-02-18,15:31,v3,late return,What happens if I bring it back an hour and a half late?,policy-7 policy-8 policy-6 policy-9,733,186,3.0,0.000166,,yes
+L229,2027-02-18,16:04,v3,delivery,"Delivery to Mansfield possible, and what does it cost?",policy-7 policy-6 policy-4 price-SL-26,706,172,1.5,0.000157,,yes
+L230,2027-02-18,16:19,v3,delivery,"We are in Dayton, about 70 miles. Do you deliver there?",policy-7 policy-11 policy-2 price-CM-9,744,231,1.1,0.000190,,no
+L231,2027-02-18,16:58,v3,late return,We are three hours behind. What do you charge for the skid steer?,price-SK-75 policy-10 policy-4 price-SL-26,683,188,0.7,0.000162,,no
+L232,2027-02-19,06:44,v3,late return,"Sorry, I come with the machine 1 hour and half after the time. I must pay more? How it is count?",policy-5 policy-3 policy-6 policy-2,561,230,1.2,0.000171,,no
+L233,2027-02-19,06:47,v3,extension or cancellation,Is it true that I can cancel for free up to 48 hours before?,policy-6 policy-5 policy-1 policy-2,735,130,1.5,0.000139,,no
+L234,2027-02-19,06:51,v3,late return,"My guy is stuck on the job until 6 PM, do we pay a full day?",policy-5 policy-2 policy-8 policy-1,563,212,0.8,0.000162,,no
+L235,2027-02-19,06:57,v3,delivery,"We are in Dayton, about 70 miles. Do you deliver there?",policy-7 policy-11 policy-2 price-CM-9,655,193,0.8,0.000162,,yes
+L236,2027-02-19,07:05,v3,late return,Can I bring it tomorrow morning instead of tonight without paying?,policy-7 policy-6 policy-2 policy-1,736,247,0.6,0.000197,,no
+L237,2027-02-19,07:20,v3,late return,Can I bring it tomorrow morning instead of tonight without paying?,policy-7 policy-6 policy-2 policy-1,574,161,1.1,0.000138,,no
+L238,2027-02-19,07:29,v3,late return,"My guy is stuck on the job until 6 PM, do we pay a full day?",policy-5 policy-2 policy-8 policy-1,691,203,2.1,0.000171,,no
+L239,2027-02-19,07:43,v3,extension or cancellation,Is it true that I can cancel for free up to 48 hours before?,policy-6 policy-5 policy-1 policy-2,724,158,2.0,0.000151,up,no
+L240,2027-02-19,07:47,v3,late return,"My driver just called me, he is stuck in traffic on the interstate and he will not make it to your yard by five, more like half past six, and now I am worried what this is going to cost us, can you tell me how you handle that?",policy-7 policy-4 policy-2 policy-6,756,132,1.1,0.000142,down,no
+L241,2027-02-19,07:48,v3,delivery,Do you deliver to Zanesville?,policy-7 policy-1 policy-2 policy-6,707,205,1.2,0.000173,down,yes
+L242,2027-02-19,08:04,v3,late return,"Returned the lift at 7:30 AM instead of 5 PM yesterday, what will that cost?",policy-1 price-SL-26 policy-2 policy-7,637,71,0.9,0.000099,down,no
+L243,2027-02-19,08:23,v3,training,Does my new guy need training before he uses the lift?,policy-10 price-SL-19 policy-4 policy-2,560,153,1.8,0.000132,,no
+L244,2027-02-19,09:00,v3,delivery,Do you deliver to Zanesville?,policy-7 policy-1 policy-2 policy-6,620,124,1.4,0.000124,,yes
+L245,2027-02-19,09:31,v3,free machines,Do you have two 26 foot lifts for March 8 to 12?,price-SL-26 price-SL-19 policy-2 policy-10,706,128,1.3,0.000135,,yes
+L246,2027-02-19,09:54,v3,deposit,deposit rotary hammer no account?,policy-3 price-RH-30 policy-10 price-MX-210,702,177,1.6,0.000159,,no
+L247,2027-02-19,10:32,v3,extension or cancellation,cancel free until?,policy-6 policy-5 policy-1 policy-2,666,219,1.2,0.000176,,no
+L248,2027-02-19,10:38,v3,extension or cancellation,"Hello, I want make cancel of my rent. Until what time it is possible and I not pay?",policy-6 policy-2 policy-4 policy-1,601,209,0.9,0.000165,,no
+L249,2027-02-19,10:41,v3,late return,What happens if I bring it back an hour and a half late?,policy-7 policy-8 policy-6 policy-9,746,149,0.8,0.000149,down,no
+L250,2027-02-19,10:59,v3,price,What does the mini excavator cost for a week?,price-MX-210 price-SL-26 policy-4 price-SL-19,666,109,0.5,0.000121,,no
+L251,2027-02-19,11:04,v3,delivery,Can you deliver to a site 45 miles away?,policy-7 policy-9 policy-6 price-RH-30,650,242,2.0,0.000186,,yes
+L252,2027-02-19,11:13,v3,delivery,"We are in Dayton, about 70 miles. Do you deliver there?",policy-7 policy-11 policy-2 price-CM-9,652,79,2.8,0.000105,,yes
+L253,2027-02-19,11:14,v3,delivery,"We are in Dayton, about 70 miles. Do you deliver there?",policy-7 policy-11 policy-2 price-CM-9,642,157,1.1,0.000143,,yes
+L254,2027-02-19,11:34,v3,late return,Can I bring it tomorrow morning instead of tonight without paying?,policy-7 policy-6 policy-2 policy-1,569,175,2.0,0.000144,,no
+L255,2027-02-19,12:27,v3,late return,What happens if I bring it back an hour and a half late?,policy-7 policy-8 policy-6 policy-9,562,208,2.6,0.000160,down,yes
+L256,2027-02-19,12:30,v3,extension or cancellation,"Can I extend a rental by phone, or do I have to come in?",policy-6 policy-1 note-1 policy-8,588,141,1.1,0.000129,up,no
+L257,2027-02-19,13:08,v3,free machines,Do you have two 26 foot lifts for March 8 to 12?,price-SL-26 price-SL-19 policy-2 policy-10,638,174,1.3,0.000151,,yes
+L258,2027-02-19,13:10,v3,fuel,"We are done with the generator a day early, and my guy wants to drive it back right now, but the tank is almost empty and the next gas station is in the other direction, so is that a problem or can you just fill it up there?",policy-8 policy-7 price-GN-20 price-GN-7,643,139,1.4,0.000134,,no
+L259,2027-02-19,13:33,v3,extension or cancellation,"Hello, I want make cancel of my rent. Until what time it is possible and I not pay?",policy-6 policy-2 policy-4 policy-1,575,229,1.9,0.000172,up,no
+L260,2027-02-19,13:43,v3,deposit,Do you take a deposit on a rotary hammer? We don't have an account.,policy-3 price-RH-30 price-MX-210 note-1,718,97,0.9,0.000120,up,no
+L261,2027-02-19,13:59,v3,training,lift training needed?,price-SL-19 policy-10 price-SL-26 price-SK-75,717,71,1.6,0.000107,,no
+L262,2027-02-19,14:19,v3,delivery,Do you deliver to Zanesville?,policy-7 policy-1 policy-2 policy-6,741,94,1.9,0.000121,,yes
+L263,2027-02-19,14:21,v3,delivery,How much is delivery to a site 50 miles from you?,policy-7 price-SL-26 policy-8 price-SL-19,564,255,1.7,0.000184,,yes
+L264,2027-02-19,15:13,v3,delivery,"Delivery to Mansfield possible, and what does it cost?",policy-7 policy-6 policy-4 price-SL-26,606,94,0.9,0.000108,,yes
+L265,2027-02-19,15:18,v3,price,Can I get 20 percent off if I take two machines?,price-GN-20 policy-7 policy-3 policy-4,724,172,2.3,0.000158,,yes
+L266,2027-02-19,16:05,v3,price,Can I get 20 percent off if I take two machines?,price-GN-20 policy-7 policy-3 policy-4,755,104,2.0,0.000128,,yes
+L267,2027-02-19,16:34,v3,delivery,Can you deliver to a site 45 miles away?,policy-7 policy-9 policy-6 price-RH-30,631,196,1.3,0.000161,down,yes
+L268,2027-02-19,16:49,v3,late return,What happens if I bring it back an hour and a half late?,policy-7 policy-8 policy-6 policy-9,715,199,1.2,0.000171,down,no
+L269,2027-02-19,16:51,v3,delivery,What do you charge for delivery?,policy-7 policy-4 price-MX-210 price-SL-26,752,227,1.4,0.000189,,no

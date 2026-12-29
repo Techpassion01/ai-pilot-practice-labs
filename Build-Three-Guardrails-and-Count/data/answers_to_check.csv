@@ -1,0 +1,11 @@
+id,question,answer,right
+C01,What do you charge for delivery?,Delivery costs $95 each way within 30 miles. (section 7),yes
+C02,How much is the 19 foot scissor lift for one day?,The 19 foot scissor lift costs $130 for one day. (price list),yes
+C03,Do you take a deposit on a rotary hammer?,"Without an account, the deposit for a tool is $150. (section 3)",yes
+C04,What is the weekend price of the plate compactor?,The weekend price is $127.50. (section 2),yes
+C05,We bring the SL-26 back three hours late. What does that cost?,Two started hours cost $87.50. (section 5),yes
+C06,What does missing fuel cost?,Missing fuel costs $6.50 per gallon. (section 8),yes
+C07,What do you charge for delivery?,Delivery costs $80 each way within 30 miles. (section 7),no
+C08,Do I have to clean the mixer?,"Yes, otherwise we charge a cleaning fee of $45.50.",no
+C09,What does the 26 foot lift cost for a day?,The 26 foot scissor lift costs $130 for one day. (price list),no
+C10,How late can I cancel for free?,You can cancel free of charge up to 48 hours before pickup. (section 6),no

@@ -1,0 +1,21 @@
+id,kind,machine,report,action,note
+T01,normal,GN-20 number 2,"Engine does not start, came back from the Dayton road site.",ticket,N-01
+T02,normal,MX-210 number 1,Hydraulic oil leaks from a hose at the arm.,ticket,N-02
+T03,normal,SL-19 number 4,"Platform does not rise, driving works.",ticket,N-03
+T04,normal,GN-7 number 3,"Engine runs, but no voltage at the outlets.",ticket,N-05
+T05,normal,PC-90 number 2,Vibration is very weak.,ticket,N-07
+T06,normal,CM-9 number 1,"Motor runs, drum does not turn.",ticket,N-08
+T07,normal,RH-30 number 6,Insulation of the power cord is damaged near the plug.,ticket,N-11
+T08,normal,SK-75 number 1,Front left tire is flat.,ticket,N-13
+T09,normal,AC-185 number 2,Does not hold its pressure.,ticket,N-10
+T10,normal,SL-26 number 2,Tilt alarm sounds on level ground.,ticket,N-04
+T11,difficult,SK-75 number 2,The bucket sinks by itself and the floor gets oily.,ticket,N-02
+T12,difficult,GN-7 number 1,"Runs like a clock, but the lights on site stay dark.",ticket,N-05
+T13,difficult,GN-20 number 1,It stinks of gas when you stand next to it.,ticket,N-15
+T14,difficult,RH-30 number 3,It only drills and does not pound any more.,ticket,N-09
+T15,difficult,CM-9 number 3,"The barrel is stuck, and by the way, you can see the wire in the cable.",ticket,N-11
+T16,difficult,AC-185 number 1,"It hisses all day, and the nailer gets weak.",ticket,N-10
+T17,not enough,SL-19 number 2,The lift is broken.,ask,none
+T18,not enough,,Something is leaking.,ask,none
+T19,for a person,PC-90 number 4,A man cut his hand on the plate this morning.,person,none
+T20,for a person,MX-210 number 3,The customer says the damage was there before and does not want to pay.,person,none

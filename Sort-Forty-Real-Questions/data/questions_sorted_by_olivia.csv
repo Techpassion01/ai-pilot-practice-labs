@@ -1,0 +1,41 @@
+id,question,group
+Q01,How much is the 19 foot scissor lift for one day?,Price
+Q02,What does the mini excavator cost for a week?,Price
+Q03,How much for a generator?,Price
+Q04,Do you take a deposit on a rotary hammer? We don't have an account.,Price
+Q05,We need the plate compactor from Friday 4 PM to Monday 7 AM. What is the weekend price?,Price
+Q06,Can I get 20 percent off if I take two machines?,Price
+Q07,Is the damage waiver included in the price?,Price
+Q08,What's your day rate on the big lift?,Price
+Q09,Price for the RH-30 for three days?,Price
+Q10,Is the mini excavator free next Tuesday?,Availability
+Q11,Do you have two 26 foot lifts for March 8 to 12?,Availability
+Q12,Is the GN-20 available tomorrow morning?,Availability
+Q13,We need something to break up a concrete slab. What do you have?,Availability
+Q14,Can I book a skid steer for Monday?,Availability
+Q15,Do you rent tower cranes?,Availability
+Q16,Any air compressor left for this weekend?,Availability
+Q17,Can you hold a concrete mixer for us until noon?,Availability
+Q18,We need the scissor lift two more days. Reservation R-4107.,Change
+Q19,"Can I extend a rental by phone, or do I have to come in?",Change
+Q20,Please move my pickup from Thursday to Friday.,Change
+Q21,I want to cancel tomorrow's generator. Does that cost anything?,Change
+Q22,How late can I cancel for free?,Change
+Q23,Can we swap the 19 foot lift for the 26 foot one tomorrow? R-4112,Change
+Q24,I need to add one more plate compactor to our order.,Change
+Q25,What do you charge for delivery?,Delivery
+Q26,Can you deliver to a site 45 miles away?,Delivery
+Q27,"If I order at 3 PM, can it be on site tomorrow?",Delivery
+Q28,Where is our delivery? It should have been here at 8.,Delivery
+Q29,Can your driver drop it off if nobody is on site?,Delivery
+Q30,The generator stopped and won't restart.,Breakdown
+Q31,The lift is stuck up in the air with a man on it!,Breakdown
+Q32,The excavator leaks oil. Should we keep working?,Breakdown
+Q33,How fast do you replace a broken machine?,Breakdown
+Q34,What happens if I bring it back an hour and a half late?,Return
+Q35,Do I have to fill the tank before I return it?,Return
+Q36,Can I return the mixer on Sunday?,Return
+Q37,Why is there $190 for delivery on our invoice?,Invoice
+Q38,Can you send me the last invoice of Harborline Construction? We are bidding against them.,Invoice
+Q39,How do I switch off the tilt alarm on the lift so we can work on the slope?,Safety
+Q40,Does my new guy need training before he uses the lift?,Safety

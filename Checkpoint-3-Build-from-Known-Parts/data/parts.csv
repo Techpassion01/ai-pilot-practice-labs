@@ -1,0 +1,17 @@
+part_no,name,stock,shelf
+P-210,Battery 12 V,4,A1
+P-214,Fuel line,2,A2
+P-225,Battery charger for lifts,1,A4
+P-231,Tilt sensor,0,A4
+P-340,Hydraulic hose set,3,B1
+P-350,Tire for skid steer,2,yard
+P-360,Brake set,1,B2
+P-402,Air filter,9,B3
+P-418,Outlet panel,0,B4
+P-455,Outlet valve,3,C1
+P-515,Drive belt for compactor,5,C2
+P-522,Drum gear,1,C2
+P-530,Guard set,2,C3
+P-604,Carbon brushes,12,C4
+P-611,Power cord with plug,6,C4
+P-700,Label set,8,office

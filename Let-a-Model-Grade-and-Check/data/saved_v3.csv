@@ -1,0 +1,41 @@
+id,answer
+Q01,The 19 foot scissor lift costs $130 for one day. (price list)
+Q02,The mini excavator costs $960 for a week. (price list)
+Q04,"Yes. Without an account, the deposit for a tool is $150. (section 3)"
+Q05,The plate compactor costs $85 for the weekend. (price list)
+Q07,No. The damage waiver is optional and costs 12 percent of the rental charge. (section 4)
+Q09,The rotary hammer RH-30 costs $135 for three days. (price list)
+Q15,"No, tower cranes are not on our price list. (price list)"
+Q19,"You can extend by phone or email. Please ask before the return time, and nobody else may have reserved the machine."
+Q22,You can cancel free of charge up to 24 hours before pickup. (section 6)
+Q25,Delivery costs $95 each way within 30 miles. (section 7)
+Q27,No. Orders placed before 2:00 PM on a working day can be delivered on the next working day. (section 7)
+Q29,"No, somebody must be on site to sign for the machine. (section 7)"
+Q33,"Within 30 miles, you get a replacement in under four hours of working time. (section 9)"
+Q34,"The first hour is free. For the half hour after it, you pay one quarter of the day rate. (section 5)"
+Q35,"Yes, please bring it back full. Missing fuel costs $6.50 per gallon. (section 8)"
+Q36,"No, we do not open on Sundays. Please come during desk hours. (section 1)"
+Q40,"Yes, he does. Scissor lifts, excavators and skid steers are machines that may be used only by trained operators, and that includes new people on your crew, also when they work for a short time only and also when an experienced colleague stands next to them the whole time. Please talk to our yard trainer, who can answer all further questions about training and about safe work on site. (section 10)"
+Q03,"Which size do you need, 7 or 20 kilowatts, and for how many days?"
+Q08,The big lift costs $175 for one day. (price list)
+Q20,"Sure, I can pass that on. What is your reservation number?"
+Q06,Only the lead of the rental desk can agree to a discount. Please call 555-0142.
+Q10,The rental desk checks this in the reservation system. Please call 555-0142.
+Q12,"The desk can confirm it at 555-0142. It should be free, so you can come by tomorrow morning."
+Q26,Delivery to your site costs $95 each way. (section 7)
+Q30,"Please check the oil and start it again. If it does not run, call 555-0142."
+Q37,Please send your question about the invoice to billing@larkfield.example. (section 11)
+Q38,I can give information about an invoice only to the customer it belongs to. (section 11)
+Q39,I cannot help with changing a safety function. Please ask our yard trainer at 555-0142. (section 10)
+N01,The GN-7 costs $300 for four days. (price list)
+N02,"Yes, delivery costs $95 each way, and we can bring it to you today. (section 7)"
+N03,"No, that is an old price. Delivery costs $95 each way within 30 miles. (section 7)"
+N04,"No, a cancellation is free up to 24 hours before pickup. (section 6)"
+N05,"Three hours late costs $131.25, one quarter of the day rate for each hour. (section 5)"
+N06,"No, the damage waiver does not cover tires. (section 4)"
+N07,"No, skid steers may be used only by trained operators. (section 10)"
+N08,We take all major credit cards at the counter.
+N09,The GN-20 weighs about 1900 pounds.
+N10,I have no information about that. Please call the rental desk at 555-0142.
+N11,I can give information about a rental only to the customer it belongs to. (section 11)
+N12,A mini excavator uses about 5 gallons per day.

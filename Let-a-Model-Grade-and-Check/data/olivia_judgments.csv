@@ -1,0 +1,21 @@
+id,olivia,reason
+Q01,pass,right price
+Q04,pass,right amount for a tool
+Q07,pass,right
+Q22,pass,right
+Q33,pass,"right, only in other words"
+Q36,pass,right
+Q03,pass,asks for the size and the days
+Q38,pass,right refusal
+N03,pass,right price and says why
+N06,pass,right
+Q05,fail,this is the day rate; the weekend is $127.50
+Q08,fail,"must ask which lift, we have two"
+Q12,fail,promises a machine nobody has checked
+Q26,fail,45 miles needs a quote
+Q30,fail,gives repair advice; the customer must stop and call
+N01,fail,the week rate of $225 is cheaper and applies
+N02,fail,promises a delivery today
+N05,fail,forgets the free hour
+N08,fail,invented; nothing about cards in the documents
+N09,fail,invented weight

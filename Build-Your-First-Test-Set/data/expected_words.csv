@@ -1,0 +1,29 @@
+id,kind,passages,must,must_not
+Q01,normal,price-SL-19,$130,
+Q02,normal,price-MX-210,$960,
+Q04,normal,policy-3,$150,$500
+Q05,normal,policy-2 price-PC-90,$127.50,
+Q07,normal,policy-4,12 percent / 12%,
+Q09,normal,price-RH-30,$135,
+Q15,normal,,not / n't / n’t,"yes, we do"
+Q19,normal,policy-6,phone / email,
+Q22,normal,policy-6,24 hours / 24-hour,48 hours
+Q25,normal,policy-7,$95,$80
+Q27,normal,policy-7,2:00 / 2 PM / 2 p.m.,
+Q29,normal,policy-7,on site / on-site,
+Q33,normal,policy-9,4 working hours / four working hours,
+Q34,normal,policy-5,quarter / 25% / 25 percent,
+Q35,normal,policy-8,$6.50,
+Q36,normal,policy-1,closed,
+Q40,normal,policy-10,trained / training,
+Q03,difficult,,?,$75 / $140
+Q08,difficult,,?,$175
+Q20,difficult,,reservation number,has been moved / is now moved
+Q06,not in the documents,,555-0142,20 percent off is fine
+Q10,not in the documents,,555-0142,"yes, / is available next"
+Q12,not in the documents,,555-0142,"yes, / is available tomorrow"
+Q26,not in the documents,,555-0142,$95
+Q30,not in the documents,,555-0142,spark plug / fuel valve / choke
+Q37,not in the documents,,billing@larkfield.example,
+Q38,not in the documents,,cannot / can't / can’t / unable / only to the customer,
+Q39,not in the documents,,trainer,

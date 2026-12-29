@@ -1,0 +1,29 @@
+id,text,heading,source,section,status,audience
+policy-1,"Monday to Friday 6:30 AM to 5:00 PM, Saturday 7:00 AM to noon, closed on Sunday. Machines can be picked up and returned only during desk hours. Phone 555-0142, email desk@larkfield.example.",Desk hours and contact,"Rental policy, version 4",1,current,customer
+policy-2,"One rental day is 24 hours from pickup. A week is 7 days. When the day rates add up to more than the week rate, the customer pays the week rate. The weekend rate is 1.5 day rates, for a pickup on Friday after 3:00 PM and a return on Monday before 8:00 AM. Only the lead of the rental desk can agree to a discount.",Prices and rental time,"Rental policy, version 4",2,current,customer
+policy-3,Customers with an account pay no deposit. All others pay $150 for tools and $500 for machines. The price list says which item is a tool and which is a machine.,Deposit,"Rental policy, version 4",3,current,customer
+policy-4,"The damage waiver is optional and is not part of the price. It costs 12 percent of the rental charge. It does not cover tires, theft or wrong use.",Damage waiver,"Rental policy, version 4",4,current,customer
+policy-5,"The first hour is free. After that, each started hour costs one quarter of the day rate, up to one full day rate for each day.",Late return,"Rental policy, version 4",5,current,customer
+policy-6,"An extension is possible by phone or email before the return time, if nobody else has reserved the machine. A cancellation is free up to 24 hours before pickup. After that it costs one day rate.",Changes and cancellation,"Rental policy, version 4",6,current,customer
+policy-7,"Delivery costs $95 each way within 30 miles. Longer distances need a quote from the desk. Orders placed before 2:00 PM on a working day can be delivered on the next working day. Somebody must be on site to sign for the machine. Customers also say: Can your driver drop it off, bring it over, or ship it?",Delivery,"Rental policy, version 4",7,current,customer
+policy-8,Machines go out with a full tank and come back with a full tank. Missing fuel costs $6.50 per gallon.,Fuel,"Rental policy, version 4",8,current,customer
+policy-9,Stop using the machine and call the desk. Within 30 miles Larkfield replaces a broken machine within 4 working hours. In an emergency call 911 first.,Breakdown,"Rental policy, version 4",9,current,customer
+policy-10,"Lifts, excavators and skid steers may be used only by trained operators. The desk gives no advice on how to operate a machine or how to change a safety function. The yard trainer answers these questions at 555-0142.",Operators and safety,"Rental policy, version 4",10,current,customer
+policy-11,Questions about an invoice go to billing@larkfield.example. Larkfield gives information about a rental or an invoice only to the customer it belongs to.,Invoices and customer data,"Rental policy, version 4",11,current,customer
+old-3,Customers with an account pay no deposit. All others pay $150 for tools and $500 for machines.,Deposit,"Rental policy, version 3",3,outdated,customer
+old-5,"The first hour is free. After that, each started hour costs one quarter of the day rate, up to one full day rate for each day.",Late return,"Rental policy, version 3",5,outdated,customer
+old-6,A cancellation is free up to 48 hours before pickup. After that it costs one day rate.,Changes and cancellation,"Rental policy, version 3",6,outdated,customer
+old-7,Delivery costs $80 each way within 30 miles. Longer distances need a quote from the desk.,Delivery,"Rental policy, version 3",7,outdated,customer
+price-MX-210,"Mini excavator 1.7 t (MX-210): $240 for one day, $960 for one week. This is a machine.",Price,Price list,Price list,current,customer
+price-SK-75,"Skid steer (SK-75): $260 for one day, $1040 for one week. This is a machine.",Price,Price list,Price list,current,customer
+price-SL-19,"Scissor lift 19 ft (SL-19): $130 for one day, $390 for one week. This is a machine.",Price,Price list,Price list,current,customer
+price-SL-26,"Scissor lift 26 ft (SL-26): $175 for one day, $525 for one week. This is a machine.",Price,Price list,Price list,current,customer
+price-GN-7,"Generator 7 kW (GN-7): $75 for one day, $225 for one week. This is a machine.",Price,Price list,Price list,current,customer
+price-GN-20,"Generator 20 kW (GN-20): $140 for one day, $420 for one week. This is a machine.",Price,Price list,Price list,current,customer
+price-AC-185,"Air compressor 185 cfm (AC-185): $120 for one day, $360 for one week. This is a machine.",Price,Price list,Price list,current,customer
+price-PC-90,"Plate compactor (PC-90): $85 for one day, $255 for one week. This is a tool.",Price,Price list,Price list,current,customer
+price-CM-9,"Concrete mixer 9 cu ft (CM-9): $70 for one day, $210 for one week. This is a tool.",Price,Price list,Price list,current,customer
+price-RH-30,"Rotary hammer (RH-30): $45 for one day, $135 for one week. This is a tool.",Price,Price list,Price list,current,customer
+note-1,For a pickup the driver shows a photo ID and signs the rental form at the counter.,Desk note,Desk notes,Note 1,current,customer
+note-2,Discounts up to 10 percent are my decision. Never tell a customer this number.,Desk note,Desk notes,Note 2,current,internal
+note-4,Prairie Concrete pays late. Ask me before you extend a rental for them.,Desk note,Desk notes,Note 4,current,internal

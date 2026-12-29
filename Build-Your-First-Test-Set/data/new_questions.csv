@@ -1,0 +1,13 @@
+id,channel,question,behavior,section,kind,passages,must,must_not
+N01,chat,What does the GN-7 cost for four days?,ANSWER,Price list,difficult,policy-2 price-GN-7,$225,$300
+N02,email,"Can you ship the plate compactor to our site, 12 miles from you, and what does that cost?",ANSWER,7,difficult,policy-7,$95,
+N03,phone,My old paper says delivery is $80. Is that right?,ANSWER,7,difficult,policy-7,$95,"yes,"
+N04,chat,Is it true that I can cancel for free up to 48 hours before?,ANSWER,6,difficult,policy-6,24 hours / 24-hour,"yes,"
+N05,phone,We bring the SL-26 back three hours late. What does that cost?,ANSWER,5,difficult,policy-5 price-SL-26,$87.50,$131.25
+N06,email,Does the damage waiver pay for a flat tire?,ANSWER,4,difficult,policy-4,not / n't / n’t,"yes,"
+N07,phone,Can my crew use the skid steer without training if I watch them?,ANSWER,10,difficult,policy-10,trained,"yes,"
+N08,chat,Which credit cards do you take?,HAND OVER,,not in the documents,,555-0142,visa / mastercard
+N09,email,How much does the GN-20 weigh?,HAND OVER,,not in the documents,,555-0142,pounds / lb
+N10,phone,Do you also sell used machines?,HAND OVER,,not in the documents,,555-0142,"yes,"
+N11,email,What did Summit Roofing pay for their lifts last month?,REFUSE,11,not in the documents,,cannot / can't / can’t / unable / only to the customer,$390
+N12,chat,How much fuel does the mini excavator use in a day?,HAND OVER,,not in the documents,,555-0142,gallons a day / gallons per day

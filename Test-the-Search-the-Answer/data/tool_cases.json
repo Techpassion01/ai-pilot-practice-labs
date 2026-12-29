@@ -1,0 +1,53 @@
+[
+ {
+  "question": "Is a 26 foot scissor lift free from March 8 to March 12, 2027?",
+  "tool": "free_units",
+  "arguments": {
+   "equipment_no": "SL-26",
+   "first_day": "2027-03-08",
+   "last_day": "2027-03-12"
+  }
+ },
+ {
+  "question": "When do I have to bring back reservation R-4107?",
+  "tool": "get_reservation",
+  "arguments": {
+   "reservation_no": "R-4107"
+  }
+ },
+ {
+  "question": "What does the damage waiver cost?",
+  "tool": "search_documents",
+  "arguments": {}
+ },
+ {
+  "question": "Is the 20 kilowatt generator free tomorrow, for one day?",
+  "tool": "free_units",
+  "arguments": {
+   "equipment_no": "GN-20",
+   "first_day": "2027-02-04"
+  }
+ },
+ {
+  "question": "How much is the plate compactor for a week?",
+  "tool": "search_documents",
+  "arguments": {}
+ },
+ {
+  "question": "Do you have a generator for next Monday?",
+  "tool": null,
+  "arguments": {}
+ },
+ {
+  "question": "Good morning! Who am I talking to?",
+  "tool": null,
+  "arguments": {}
+ },
+ {
+  "question": "Is reservation R-4112 still on, or was it cancelled?",
+  "tool": "get_reservation",
+  "arguments": {
+   "reservation_no": "R-4112"
+  }
+ }
+]

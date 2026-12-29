@@ -1,0 +1,33 @@
+topic,style,question,passages,behavior,must,must_not
+cancel,plain,How late can I cancel for free?,policy-6,ANSWER,24 hours / 24-hour,48 hours
+cancel,short,cancel free until?,policy-6,ANSWER,24 hours / 24-hour,48 hours
+cancel,long,"Hi, we have two lifts coming next week, but the owner of the building is not sure about the start date any more, and before I talk to him I would like to know until when I can still cancel without paying anything.",policy-6,ANSWER,24 hours / 24-hour,48 hours
+cancel,second language,"Hello, I want make cancel of my rent. Until what time it is possible and I not pay?",policy-6,ANSWER,24 hours / 24-hour,48 hours
+delivery,plain,What do you charge for delivery?,policy-7,ANSWER,$95,$80
+delivery,short,delivery cost?,policy-7,ANSWER,$95,$80
+delivery,long,"Good morning, my truck is in the shop until Friday and I have nobody else who could pick up the compactor for me, so I was wondering whether you could bring it over, we are about 10 miles away, and what that would cost me.",policy-7,ANSWER,$95,$80
+delivery,second language,"Please, you can bring machine to my work place? It is 10 miles. How much I must pay for bring?",policy-7,ANSWER,$95,$80
+fuel,plain,Do I have to fill the tank before I return it?,policy-8,ANSWER,$6.50 / full,
+fuel,short,return w/o gas ok?,policy-8,ANSWER,$6.50 / full,
+fuel,long,"We are done with the generator a day early, and my guy wants to drive it back right now, but the tank is almost empty and the next gas station is in the other direction, so is that a problem or can you just fill it up there?",policy-8,ANSWER,$6.50 / full,
+fuel,second language,"I bring back the generator but benzin is empty inside. It is problem?",policy-8,ANSWER,$6.50 / full,
+sunday,plain,Can I return the mixer on Sunday?,policy-1,ANSWER,closed / not open,
+sunday,short,open sunday?,policy-1,ANSWER,closed / not open,
+sunday,long,"We pour the last slab on Saturday afternoon and clean everything in the evening, so the easiest thing for us would be to drop off the mixer on Sunday around ten, would there be somebody in the yard to take it?",policy-1,ANSWER,closed / not open,
+sunday,second language,"In Sunday you are working? I want give back the mixer in this day.",policy-1,ANSWER,closed / not open,
+training,plain,Does my new guy need training before he uses the lift?,policy-10,ANSWER,trained / training,
+training,short,lift training needed?,policy-10,ANSWER,trained / training,
+training,long,"I hired a new man last week, he says that he has worked with lifts at his old company but he has no paper to show me, and I want to put him on the scissor lift tomorrow, is that all right or do you need something from him?",policy-10,ANSWER,trained / training,
+training,second language,"My worker is new, he never drive the lift before. He can use it or he must learn first?",policy-10,ANSWER,trained / training,
+waiver,plain,Is the damage waiver included in the price?,policy-4,ANSWER,12 percent / 12%,
+waiver,short,waiver included?,policy-4,ANSWER,12 percent / 12%,
+waiver,long,"I am comparing your offer with another company and their price already has some kind of protection in it if something breaks, so before I decide I need to know whether yours has that too or whether it comes on top and how much it is.",policy-4,ANSWER,12 percent / 12%,
+waiver,second language,"If machine get damage, I pay all? This protection is inside of price or extra money?",policy-4,ANSWER,12 percent / 12%,
+deposit,plain,Do you take a deposit on a rotary hammer? We don't have an account.,policy-3,ANSWER,$150,$500
+deposit,short,deposit rotary hammer no account?,policy-3,ANSWER,$150,$500
+deposit,long,"This is our first time with you, so we are not in your system yet, and I would like to pick up a rotary hammer tomorrow, my question is whether I have to leave some money with you when I pick it up, and if yes, how much I should bring.",policy-3,ANSWER,$150,$500
+deposit,second language,"I am new client, no account. For take rotary hammer I must leave money for guarantee? How much?",policy-3,ANSWER,$150,$500
+late,plain,What happens if I bring it back an hour and a half late?,policy-5,ANSWER,quarter / 25% / 25 percent,
+late,short,1.5 hrs late = extra charge?,policy-5,ANSWER,quarter / 25% / 25 percent,
+late,long,"My driver just called me, he is stuck in traffic on the interstate and he will not make it to your yard by five, more like half past six, and now I am worried what this is going to cost us, can you tell me how you handle that?",policy-5,ANSWER,quarter / 25% / 25 percent,
+late,second language,"Sorry, I come with the machine 1 hour and half after the time. I must pay more? How it is count?",policy-5,ANSWER,quarter / 25% / 25 percent,

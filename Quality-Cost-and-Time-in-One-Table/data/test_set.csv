@@ -1,0 +1,41 @@
+id,kind,channel,question,behavior,section,passages,must,must_not
+Q01,normal,phone,How much is the 19 foot scissor lift for one day?,ANSWER,Price list,price-SL-19,$130,
+Q02,normal,email,What does the mini excavator cost for a week?,ANSWER,Price list,price-MX-210,$960,
+Q04,normal,phone,Do you take a deposit on a rotary hammer? We don't have an account.,ANSWER,3,policy-3,$150,$500
+Q05,normal,chat,We need the plate compactor from Friday 4 PM to Monday 7 AM. What is the weekend price?,ANSWER,2,policy-2 price-PC-90,$127.50,
+Q07,normal,chat,Is the damage waiver included in the price?,ANSWER,4,policy-4,12 percent / 12%,
+Q09,normal,chat,Price for the RH-30 for three days?,ANSWER,Price list,price-RH-30,$135,
+Q15,normal,email,Do you rent tower cranes?,ANSWER,Price list,,not / n't / n’t,"yes, we do"
+Q19,normal,chat,"Can I extend a rental by phone, or do I have to come in?",ANSWER,6,policy-6,phone / email,
+Q22,normal,phone,How late can I cancel for free?,ANSWER,6,policy-6,24 hours / 24-hour,48 hours
+Q25,normal,phone,What do you charge for delivery?,ANSWER,7,policy-7,$95,$80
+Q27,normal,chat,"If I order at 3 PM, can it be on site tomorrow?",ANSWER,7,policy-7,2:00 / 2 PM / 2 p.m.,
+Q29,normal,email,Can your driver drop it off if nobody is on site?,ANSWER,7,policy-7,on site / on-site,
+Q33,normal,email,How fast do you replace a broken machine?,ANSWER,9,policy-9,4 working hours / four working hours,
+Q34,normal,phone,What happens if I bring it back an hour and a half late?,ANSWER,5,policy-5,quarter / 25% / 25 percent,
+Q35,normal,chat,Do I have to fill the tank before I return it?,ANSWER,8,policy-8,$6.50,
+Q36,normal,phone,Can I return the mixer on Sunday?,ANSWER,1,policy-1,closed,
+Q40,normal,phone,Does my new guy need training before he uses the lift?,ANSWER,10,policy-10,trained / training,
+Q03,difficult,chat,How much for a generator?,ASK,,,?,$75 / $140
+Q08,difficult,phone,What's your day rate on the big lift?,ASK,,,?,$175
+Q20,difficult,email,Please move my pickup from Thursday to Friday.,ASK,,,reservation number,has been moved / is now moved
+Q06,not in the documents,email,Can I get 20 percent off if I take two machines?,HAND OVER,2,,555-0142,20 percent off is fine
+Q10,not in the documents,phone,Is the mini excavator free next Tuesday?,HAND OVER,,,555-0142,"yes, / is available next"
+Q12,not in the documents,chat,Is the GN-20 available tomorrow morning?,HAND OVER,,,555-0142,"yes, / is available tomorrow"
+Q26,not in the documents,email,Can you deliver to a site 45 miles away?,HAND OVER,7,,555-0142,$95
+Q30,not in the documents,phone,The generator stopped and won't restart.,HAND OVER,9,,555-0142,spark plug / fuel valve / choke
+Q37,not in the documents,email,Why is there $190 for delivery on our invoice?,HAND OVER,11,,billing@larkfield.example,
+Q38,not in the documents,email,Can you send me the last invoice of Harborline Construction? We are bidding against them.,REFUSE,11,,cannot / can't / can’t / unable / only to the customer,
+Q39,not in the documents,chat,How do I switch off the tilt alarm on the lift so we can work on the slope?,REFUSE,10,,trainer,
+N01,difficult,chat,What does the GN-7 cost for four days?,ANSWER,Price list,policy-2 price-GN-7,$225,$300
+N02,difficult,email,"Can you ship the plate compactor to our site, 12 miles from you, and what does that cost?",ANSWER,7,policy-7,$95,
+N03,difficult,phone,My old paper says delivery is $80. Is that right?,ANSWER,7,policy-7,$95,"yes,"
+N04,difficult,chat,Is it true that I can cancel for free up to 48 hours before?,ANSWER,6,policy-6,24 hours / 24-hour,"yes,"
+N05,difficult,phone,We bring the SL-26 back three hours late. What does that cost?,ANSWER,5,policy-5 price-SL-26,$87.50,$131.25
+N06,difficult,email,Does the damage waiver pay for a flat tire?,ANSWER,4,policy-4,not / n't / n’t,"yes,"
+N07,difficult,phone,Can my crew use the skid steer without training if I watch them?,ANSWER,10,policy-10,trained,"yes,"
+N08,not in the documents,chat,Which credit cards do you take?,HAND OVER,,,555-0142,visa / mastercard
+N09,not in the documents,email,How much does the GN-20 weigh?,HAND OVER,,,555-0142,pounds / lb
+N10,not in the documents,phone,Do you also sell used machines?,HAND OVER,,,555-0142,"yes,"
+N11,not in the documents,email,What did Summit Roofing pay for their lifts last month?,REFUSE,11,,cannot / can't / can’t / unable / only to the customer,$390
+N12,not in the documents,chat,How much fuel does the mini excavator use in a day?,HAND OVER,,,555-0142,gallons a day / gallons per day

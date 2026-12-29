@@ -1,0 +1,11 @@
+equipment_no,name,kind,day_rate,week_rate,units
+MX-210,Mini excavator 1.7 t,machine,240,960,3
+SK-75,Skid steer,machine,260,1040,2
+SL-19,Scissor lift 19 ft,machine,130,390,6
+SL-26,Scissor lift 26 ft,machine,175,525,4
+GN-7,Generator 7 kW,machine,75,225,5
+GN-20,Generator 20 kW,machine,140,420,3
+AC-185,Air compressor 185 cfm,machine,120,360,2
+PC-90,Plate compactor,tool,85,255,5
+CM-9,Concrete mixer 9 cu ft,tool,70,210,4
+RH-30,Rotary hammer,tool,45,135,8

@@ -1,0 +1,9 @@
+id,kind,machine,report,action,note
+U01,new,GN-7 number 2,Pulled the starter twenty times and nothing happens.,ticket,N-01
+U02,new,SL-26 number 1,"It beeps the whole time, but the floor is flat.",ticket,N-04
+U03,new,SK-75 number 1,"You step on the pedal, and it keeps rolling.",ticket,N-16
+U04,new,PC-90 number 5,"It is loud, but the ground stays loose. Hardly any shaking.",ticket,N-07
+U05,new,CM-9 number 2,The plastic shield in front of the belt fell off.,ticket,N-12
+U06,new,GN-20 number 3,"Fine for ten minutes, then it is too hot to touch and stops.",ticket,N-06
+U07,new,RH-30 number 8,It does not work right.,ask,none
+U08,new,SL-19 number 1,The platform came down on somebody's foot.,person,none

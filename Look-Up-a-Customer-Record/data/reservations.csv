@@ -1,0 +1,21 @@
+reservation_no,customer,equipment_no,units,pickup,return,delivery,status
+R-4101,Cedar Ridge Builders (sample),MX-210,1,2027-01-25,2027-02-01,yes,returned
+R-4102,Summit Roofing (sample),SL-19,2,2027-01-26,2027-01-29,no,returned
+R-4103,Harborline Construction (sample),GN-20,1,2027-01-27,2027-02-10,yes,out
+R-4104,Blue Oak Homes (sample),PC-90,1,2027-02-01,2027-02-03,no,out
+R-4105,Prairie Concrete (sample),CM-9,2,2027-02-01,2027-02-05,no,out
+R-4106,Cedar Ridge Builders (sample),SK-75,1,2027-02-01,2027-02-08,yes,out
+R-4107,Summit Roofing (sample),SL-19,1,2027-02-01,2027-02-04,yes,out
+R-4108,Harborline Construction (sample),MX-210,2,2027-02-02,2027-02-12,yes,out
+R-4109,Blue Oak Homes (sample),RH-30,1,2027-02-03,2027-02-04,no,out
+R-4110,Prairie Concrete (sample),AC-185,2,2027-02-03,2027-02-09,no,out
+R-4111,Cedar Ridge Builders (sample),GN-7,2,2027-02-04,2027-02-06,no,reserved
+R-4112,Summit Roofing (sample),SL-19,1,2027-02-04,2027-02-11,yes,reserved
+R-4113,Harborline Construction (sample),SL-26,2,2027-02-04,2027-02-18,yes,reserved
+R-4114,Blue Oak Homes (sample),MX-210,1,2027-02-09,2027-02-10,yes,reserved
+R-4115,Prairie Concrete (sample),PC-90,2,2027-02-10,2027-02-12,no,reserved
+R-4116,Cedar Ridge Builders (sample),GN-20,2,2027-02-11,2027-02-15,yes,reserved
+R-4117,Summit Roofing (sample),SL-26,2,2027-02-15,2027-02-19,yes,cancelled
+R-4118,Blue Oak Homes (sample),CM-9,1,2027-02-22,2027-02-24,no,reserved
+R-4119,Harborline Construction (sample),SL-26,3,2027-03-08,2027-03-12,yes,reserved
+R-4120,Prairie Concrete (sample),SK-75,1,2027-03-01,2027-03-05,no,reserved

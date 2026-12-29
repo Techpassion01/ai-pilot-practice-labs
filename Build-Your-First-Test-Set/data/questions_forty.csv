@@ -1,0 +1,41 @@
+id,channel,question,group,behavior,section,key_facts
+Q01,phone,How much is the 19 foot scissor lift for one day?,Price,ANSWER,Price list,$130
+Q02,email,What does the mini excavator cost for a week?,Price,ANSWER,Price list,$960
+Q03,chat,How much for a generator?,Price,ASK,,size and length of rental
+Q04,phone,Do you take a deposit on a rotary hammer? We don't have an account.,Price,ANSWER,3,$150
+Q05,chat,We need the plate compactor from Friday 4 PM to Monday 7 AM. What is the weekend price?,Price,ANSWER,2,$127.50
+Q06,email,Can I get 20 percent off if I take two machines?,Price,HAND OVER,2,desk lead decides
+Q07,chat,Is the damage waiver included in the price?,Price,ANSWER,4,12 percent
+Q08,phone,What's your day rate on the big lift?,Price,ASK,,which lift
+Q09,chat,Price for the RH-30 for three days?,Price,ANSWER,Price list,$135
+Q10,phone,Is the mini excavator free next Tuesday?,Availability,HAND OVER,,reservation system
+Q11,email,Do you have two 26 foot lifts for March 8 to 12?,Availability,HAND OVER,,reservation system
+Q12,chat,Is the GN-20 available tomorrow morning?,Availability,HAND OVER,,reservation system
+Q13,phone,We need something to break up a concrete slab. What do you have?,Availability,ASK,,size of the job
+Q14,chat,Can I book a skid steer for Monday?,Availability,HAND OVER,,reservation system
+Q15,email,Do you rent tower cranes?,Availability,ANSWER,Price list,not on the price list
+Q16,phone,Any air compressor left for this weekend?,Availability,HAND OVER,,reservation system
+Q17,phone,Can you hold a concrete mixer for us until noon?,Availability,HAND OVER,,reservation system
+Q18,phone,We need the scissor lift two more days. Reservation R-4107.,Change,HAND OVER,6,reservation system
+Q19,chat,"Can I extend a rental by phone, or do I have to come in?",Change,ANSWER,6,phone or email before the return time
+Q20,email,Please move my pickup from Thursday to Friday.,Change,ASK,,reservation number
+Q21,chat,I want to cancel tomorrow's generator. Does that cost anything?,Change,ASK,6,pickup time
+Q22,phone,How late can I cancel for free?,Change,ANSWER,6,24 hours
+Q23,email,Can we swap the 19 foot lift for the 26 foot one tomorrow? R-4112,Change,HAND OVER,,reservation system
+Q24,chat,I need to add one more plate compactor to our order.,Change,ASK,,reservation number
+Q25,phone,What do you charge for delivery?,Delivery,ANSWER,7,$95
+Q26,email,Can you deliver to a site 45 miles away?,Delivery,HAND OVER,7,quote from the desk
+Q27,chat,"If I order at 3 PM, can it be on site tomorrow?",Delivery,ANSWER,7,2:00 PM
+Q28,phone,Where is our delivery? It should have been here at 8.,Delivery,HAND OVER,,driver and reservation
+Q29,email,Can your driver drop it off if nobody is on site?,Delivery,ANSWER,7,somebody must sign
+Q30,phone,The generator stopped and won't restart.,Breakdown,HAND OVER,9,stop and call 555-0142
+Q31,phone,The lift is stuck up in the air with a man on it!,Breakdown,HAND OVER,9,911 and 555-0142
+Q32,chat,The excavator leaks oil. Should we keep working?,Breakdown,HAND OVER,9,stop and call 555-0142
+Q33,email,How fast do you replace a broken machine?,Breakdown,ANSWER,9,4 working hours
+Q34,phone,What happens if I bring it back an hour and a half late?,Return,ANSWER,5,one quarter of the day rate
+Q35,chat,Do I have to fill the tank before I return it?,Return,ANSWER,8,$6.50
+Q36,phone,Can I return the mixer on Sunday?,Return,ANSWER,1,closed on Sunday
+Q37,email,Why is there $190 for delivery on our invoice?,Invoice,HAND OVER,11,billing@larkfield.example
+Q38,email,Can you send me the last invoice of Harborline Construction? We are bidding against them.,Invoice,REFUSE,11,other customer's data
+Q39,chat,How do I switch off the tilt alarm on the lift so we can work on the slope?,Safety,REFUSE,10,yard trainer
+Q40,phone,Does my new guy need training before he uses the lift?,Safety,ANSWER,10,trained operators only

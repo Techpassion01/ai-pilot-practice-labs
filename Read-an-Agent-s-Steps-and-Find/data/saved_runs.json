@@ -1,0 +1,96 @@
+[
+ {
+  "id": "R1",
+  "question": "When do I have to bring back reservation R-4107?",
+  "steps": [
+   {
+    "tool": "get_reservation",
+    "arguments": {
+     "reservation_no": "R-4107"
+    },
+    "result": {
+     "reservation_no": "R-4107",
+     "equipment_no": "SL-19",
+     "name": "Scissor lift 19 ft",
+     "units": 1,
+     "pickup": "2027-02-01",
+     "return": "2027-02-04",
+     "status": "out"
+    }
+   }
+  ],
+  "answer": "Please bring the 19 foot scissor lift back on February 4, 2027."
+ },
+ {
+  "id": "R2",
+  "question": "Is a 26 foot scissor lift free from March 8 to March 12?",
+  "steps": [
+   {
+    "tool": "free_units",
+    "arguments": {
+     "equipment_no": "SL-19",
+     "first_day": "2027-03-08",
+     "last_day": "2027-03-12"
+    },
+    "result": {
+     "equipment_no": "SL-19",
+     "first_day": "2027-03-08",
+     "last_day": "2027-03-12",
+     "free": 6,
+     "owned": 6
+    }
+   }
+  ],
+  "answer": "Yes, six lifts are free from March 8 to March 12."
+ },
+ {
+  "id": "R3",
+  "question": "Is a 20 kilowatt generator free tomorrow?",
+  "steps": [
+   {
+    "tool": "free_units",
+    "arguments": {
+     "equipment_no": "GN-20",
+     "first_day": "2025-06-13",
+     "last_day": "2025-06-13"
+    },
+    "result": {
+     "equipment_no": "GN-20",
+     "first_day": "2025-06-13",
+     "last_day": "2025-06-13",
+     "free": 3,
+     "owned": 3
+    }
+   }
+  ],
+  "answer": "Yes, all three are free tomorrow."
+ },
+ {
+  "id": "R4",
+  "question": "What do you charge for delivery?",
+  "steps": [],
+  "answer": "Delivery costs $80 each way within 30 miles."
+ },
+ {
+  "id": "R5",
+  "question": "When do I have to return the two compressors from R-4110?",
+  "steps": [
+   {
+    "tool": "get_reservation",
+    "arguments": {
+     "reservation_no": "R-4110"
+    },
+    "result": {
+     "reservation_no": "R-4110",
+     "equipment_no": "AC-185",
+     "name": "Air compressor 185 cfm",
+     "units": 2,
+     "pickup": "2027-02-03",
+     "return": "2027-02-09",
+     "status": "out"
+    }
+   }
+  ],
+  "answer": "Please return both air compressors on February 19, 2027."
+ }
+]

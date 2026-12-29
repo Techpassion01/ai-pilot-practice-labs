@@ -1,0 +1,19 @@
+id,question,must_find
+S01,How late can I cancel for free?,24 hours
+S02,What do you charge for delivery?,$95
+S03,Is the damage waiver included in the price?,12 percent
+S04,What happens if I bring it back an hour and a half late?,one quarter of the day rate
+S05,Do I have to fill the tank before I return it?,$6.50
+S06,How fast do you replace a broken machine?,4 working hours
+S07,Do you take a deposit on a rotary hammer? We don't have an account.,$150
+S08,Can I return the mixer on Sunday?,closed on Sunday
+S09,Does my new guy need training before he uses the lift?,trained operators
+S10,Does the damage waiver pay for a flat tire?,does not cover tires
+S11,Are you open on Saturday?,Saturday 7:00 AM
+S12,"If I order at 3 PM, can it be on site tomorrow?",before 2:00 PM
+S13,Something is wrong with my bill.,billing@larkfield.example
+S14,Can I get my money back if the job is called off?,A cancellation is free
+S15,We finish later than planned. Can we keep the machine?,An extension is possible
+S16,Can you ship it to us?,$95
+S17,Can your driver drop it off if nobody is on site?,Somebody must be on site
+S18,Who pays for a flat tire?,does not cover tires

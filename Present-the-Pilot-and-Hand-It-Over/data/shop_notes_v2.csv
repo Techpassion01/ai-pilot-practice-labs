@@ -1,0 +1,17 @@
+id,title,text,urgency,first_check,part_no,status
+N-01,Engine does not start,"Engine does not start. Machines and generators with a combustion engine. People also say: it won't crank, it is dead, it only clicks, no life in it.",today,"Fuel level, then battery voltage",P-210,current
+N-02,Hydraulic oil leak,"Hydraulic oil leaks from a hose or a cylinder. Excavators and skid steers. People also say: a puddle under the arm, it is dripping, the bucket sinks by itself, oily floor.",stop now,"Look at the hoses at the arm, engine off",P-340,current
+N-03,Platform does not rise,"The platform of a scissor lift does not rise. The drive still works. People also say: it won't go up, stuck at the bottom.",today,"Emergency stop button, then battery charge",P-225,current
+N-04,Tilt alarm on level ground,"The tilt alarm of a scissor lift sounds although the ground is level. People also say: it keeps beeping, it thinks it is on a slope.",stop now,"Compare the sensor with a spirit level",P-231,current
+N-05,Generator without output,"The engine of the generator runs, but the outlets give no voltage. People also say: no juice, no power comes out, the lights stay dark.",today,"Circuit breaker of the outlet panel",P-418,current
+N-06,Overheating,"The engine overheats and switches off after a short time. People also say: it gets hot, it cuts out when it is hot.",today,"Air filter and cooling openings",P-402,current
+N-07,Compactor with weak vibration,"The plate compactor runs, but the vibration is weak. People also say: it does not shake any more, it just sits there.",this week,"Tension of the drive belt",P-515,current
+N-08,Mixer drum does not turn,"The motor of the concrete mixer runs, but the drum does not turn. People also say: the barrel is stuck, it does not spin.",today,"Belt and gear, plug pulled",P-522,current
+N-09,Rotary hammer without impact,"The rotary hammer turns, but it has no impact. People also say: it only drills, it does not pound.",this week,"Carbon brushes",P-604,current
+N-10,Compressor loses pressure,"The air compressor does not hold its pressure. People also say: it runs all the time, it hisses, the nailer gets weak.",this week,"Hose couplings and outlet valve",P-455,current
+N-11,Damaged power cord,"The insulation of a power cord or a plug is damaged. People also say: the cable is cut, I can see the wire.",stop now,"Pull the plug and tag the tool",P-611,current
+N-12,Missing guard,"A protective guard is missing or broken. People also say: the cover is gone, you can touch the moving parts.",stop now,"Tag the machine, look for the guard at the site",P-530,current
+N-13,Tire damage,"A tire is flat or worn. People also say: it lost air, no tread left.",today,"Air pressure, then the tread",P-350,current
+N-14,Paint and labels,"Scratched paint, or a sticker that nobody can read. People also say: it looks ugly, the label is gone.",this week,"Which warning labels are missing",P-700,current
+N-15,Fuel leak,"Fuel leaks, or there is a strong smell of fuel. People also say: it stinks of gas, the tank is wet.",stop now,"Close the fuel valve, keep flames away",P-214,current
+N-16,Weak brakes,"The brakes of a machine are weak or pull to one side. People also say: it takes too long to stop, it pulls to the left.",stop now,"Do not drive it, check the brake fluid",P-360,current
